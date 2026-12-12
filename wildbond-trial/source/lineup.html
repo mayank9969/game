@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Sunmeadow | Contact print</title>
+<style>
+@font-face{font-family:Fredoka;src:url('@fontsource-variable/fredoka/files/fredoka-latin-wght-normal.woff2') format('woff2');font-weight:300 700}
+@font-face{font-family:Nunito;src:url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2');font-weight:200 1000}
+*{box-sizing:border-box}body{width:2000px;height:1160px;margin:0;color:#194638;font:500 30px Fredoka;background:linear-gradient(#f9ffef,#fff9e8)}header{display:flex;align-items:center;background:#184f42;color:#fffdec;padding:0 56px;height:146px;gap:42px}h1{margin:0;font:650 71px Fredoka;letter-spacing:-.033em}h1 b{color:#ffd764}header p{font:500 31px Fredoka;margin:0 0 0 auto;color:#dbffd7}main{display:grid;padding:10px 43px;grid-template-columns:repeat(5,1fr);grid-auto-rows:463px;text-align:center;row-gap:15px}article{position:relative}article img{width:373px;height:365px;object-fit:contain;display:block;margin:auto;filter:drop-shadow(0 10px 4px rgba(24,81,54,.099))}h2{font:600 38px Fredoka;margin:0 0 5px}h2 span{font:700 23px Nunito;color:#678577;margin-right:10px}small{font:750 23px Nunito;color:#6c796d}small.pilot{color:#158568}footer{font:800 19px Nunito;text-align:center;color:#82907e;letter-spacing:2.4px;margin-top:10px}
+</style></head>
+<body><header><h1>Wildbond <b>Island</b></h1><p>Sunmeadow &nbsp; / &nbsp; Creature lineup</p></header><main></main>
+<footer>GLB CONTACT PRINT &nbsp; / &nbsp; INDIVIDUALLY FRAMED &nbsp; / &nbsp; NOT TO SCALE</footer>
+<script type="module">
+import { roster } from './roster.mjs';
+document.querySelector('main').innerHTML=roster.map(({id,number,name,pilot})=>`<article><img alt="${name}" src="../.tools/${id}-print.png"><h2><span>#${String(number).padStart(3,'0')}</span>${name}</h2><small class="${pilot?'pilot':''}">${pilot?'Animation pilot  /  10 clips':'Model review'}</small></article>`).join('');
+await Promise.all([...document.images].map(i=>i.decode()));await document.fonts.ready;window.printReady=true;
+</script></body></html>

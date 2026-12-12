@@ -1,0 +1,3182 @@
+{
+  "exports/creatures/mosskip.glb": {
+    "bytes": 556096,
+    "sha256": "21fd2d3d01b32989429d5eba331b03aa45daa0c06a3d9bad53de059a70d2a778",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_idle",
+        "seconds": 3.2,
+        "loop": true,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 0.32352,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0,
+        "studioTrack": "animations/mosskip/mosskip_idle.glb"
+      },
+      {
+        "name": "mosskip_travel",
+        "seconds": 0.8,
+        "loop": true,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 0.59551,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0,
+        "studioTrack": "animations/mosskip/mosskip_travel.glb"
+      },
+      {
+        "name": "mosskip_alert",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.04073,
+        "minimumSampledHeight": 0.00241,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_alert.glb"
+      },
+      {
+        "name": "mosskip_entrance",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.85414,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_entrance.glb"
+      },
+      {
+        "name": "mosskip_attack",
+        "seconds": 0.86667,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.22213,
+        "minimumSampledHeight": 0.00203,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_attack.glb"
+      },
+      {
+        "name": "mosskip_hit",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 1.02665,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_hit.glb"
+      },
+      {
+        "name": "mosskip_guard",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.10689,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_guard.glb"
+      },
+      {
+        "name": "mosskip_tired",
+        "seconds": 1.06667,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 1.18597,
+        "minimumSampledHeight": 0.00266,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_tired.glb"
+      },
+      {
+        "name": "mosskip_resistance",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 0.94502,
+        "minimumSampledHeight": -0.00015,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_resistance.glb"
+      },
+      {
+        "name": "mosskip_happy",
+        "seconds": 1.26667,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 1.2366,
+        "minimumSampledHeight": 0.00244,
+        "loopEndError": null,
+        "studioTrack": "animations/mosskip/mosskip_happy.glb"
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_idle.glb": {
+    "bytes": 474008,
+    "sha256": "6c75d448719cc5fd69957186e093f96c7a6a71ded7862d2f7106a9825eb0cfae",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_idle",
+        "seconds": 3.2,
+        "loop": true,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 0.32352,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_travel.glb": {
+    "bytes": 458160,
+    "sha256": "c5b997b2e7ee71aa11ca6b914e5789423170183f858daeabd6c7eff64725b17f",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_travel",
+        "seconds": 0.8,
+        "loop": true,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 0.59551,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_alert.glb": {
+    "bytes": 456836,
+    "sha256": "6e230b676adcc510c2982cb02a2461b5c13bc24fa4665ff79e46b02c58363a02",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_alert",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.04073,
+        "minimumSampledHeight": 0.00241,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_entrance.glb": {
+    "bytes": 460804,
+    "sha256": "47916819a5c19ae2c6dbb77982580ac3ef0a69f7ef555c197d398a1c7cc547f8",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_entrance",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.85414,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_attack.glb": {
+    "bytes": 458600,
+    "sha256": "aa3d8bbf2890c7d0997fdcedb874584f259cd9d938301e7e9f8987a43c10a948",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_attack",
+        "seconds": 0.86667,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.22213,
+        "minimumSampledHeight": 0.00203,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_hit.glb": {
+    "bytes": 455512,
+    "sha256": "7b450274e54b338f21c910d5574fb77e9dfc3a5d0d36e59f9b82ca6269dd32fa",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_hit",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 1.02665,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_guard.glb": {
+    "bytes": 460800,
+    "sha256": "c1c00ae94a252dc5f4d4ba160f0c97d94323601d088d07df9d317a2fc5e69776",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_guard",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 1.10689,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_tired.glb": {
+    "bytes": 459920,
+    "sha256": "079a0bc02ade7c599372dfba25751e7a3ed54afeef72c6a642e99a516236aa0f",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_tired",
+        "seconds": 1.06667,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 1.18597,
+        "minimumSampledHeight": 0.00266,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_resistance.glb": {
+    "bytes": 456844,
+    "sha256": "65b59926525847587ca0254746dcfa57ffb628a3994bfb1089c7d584632a8c90",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_resistance",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 0.94502,
+        "minimumSampledHeight": -0.00015,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/mosskip/mosskip_happy.glb": {
+    "bytes": 461240,
+    "sha256": "c1b4e034e6e5f1c8d3f08da7b1f3be21f24b4fad938848f6b34a67c157f6a585",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2980
+    },
+    "bindBounds": {
+      "min": [
+        -1.12425,
+        0.005,
+        -1.03
+      ],
+      "max": [
+        1.10004,
+        2.58452,
+        1.284
+      ]
+    },
+    "dimensions": [
+      2.22429,
+      2.57952,
+      2.314
+    ],
+    "meshInstances": 13,
+    "triangles": 14340,
+    "riggedMeshes": 13,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "stem",
+      "leaf",
+      "leaf_tip",
+      "hind_R",
+      "fore_R",
+      "hind_L",
+      "fore_L"
+    ],
+    "clips": [
+      {
+        "name": "mosskip_happy",
+        "seconds": 1.26667,
+        "loop": false,
+        "channels": 15,
+        "changingNonBodyChannels": 13,
+        "maxSampledVertexDelta": 1.2366,
+        "minimumSampledHeight": 0.00244,
+        "loopEndError": null
+      }
+    ]
+  },
+  "exports/creatures/pebblip.glb": {
+    "bytes": 353564,
+    "sha256": "29a252ef6df6c40c0a1eb7bf27dba8037c4f39b18adb20e8da2ec849ea06d247",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 5080
+    },
+    "bindBounds": {
+      "min": [
+        -1.64557,
+        -0.00752,
+        -2.944
+      ],
+      "max": [
+        1.64557,
+        2.552,
+        1.95892
+      ]
+    },
+    "dimensions": [
+      3.29114,
+      2.55952,
+      4.90292
+    ],
+    "meshInstances": 13,
+    "triangles": 16980,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/creatures/cindlet.glb": {
+    "bytes": 733848,
+    "sha256": "05554add6164cd981c79be3b2c04eaed44ed335823cec92905372b35052e48bd",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_idle",
+        "seconds": 3.2,
+        "loop": true,
+        "channels": 28,
+        "changingNonBodyChannels": 18,
+        "maxSampledVertexDelta": 0.42351,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0,
+        "studioTrack": "animations/cindlet/cindlet_idle.glb"
+      },
+      {
+        "name": "cindlet_travel",
+        "seconds": 0.8,
+        "loop": true,
+        "channels": 28,
+        "changingNonBodyChannels": 21,
+        "maxSampledVertexDelta": 0.53673,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0,
+        "studioTrack": "animations/cindlet/cindlet_travel.glb"
+      },
+      {
+        "name": "cindlet_alert",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 0.85393,
+        "minimumSampledHeight": 0.00277,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_alert.glb"
+      },
+      {
+        "name": "cindlet_entrance",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 2.00109,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_entrance.glb"
+      },
+      {
+        "name": "cindlet_attack",
+        "seconds": 0.86667,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 1.43043,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_attack.glb"
+      },
+      {
+        "name": "cindlet_hit",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 26,
+        "maxSampledVertexDelta": 0.93622,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_hit.glb"
+      },
+      {
+        "name": "cindlet_guard",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 0.78682,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_guard.glb"
+      },
+      {
+        "name": "cindlet_tired",
+        "seconds": 1.06667,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 26,
+        "maxSampledVertexDelta": 0.90491,
+        "minimumSampledHeight": 0.00282,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_tired.glb"
+      },
+      {
+        "name": "cindlet_resistance",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 0.97035,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_resistance.glb"
+      },
+      {
+        "name": "cindlet_happy",
+        "seconds": 1.26667,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 26,
+        "maxSampledVertexDelta": 1.37811,
+        "minimumSampledHeight": 0.00299,
+        "loopEndError": null,
+        "studioTrack": "animations/cindlet/cindlet_happy.glb"
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_idle.glb": {
+    "bytes": 584536,
+    "sha256": "869df743f56998c71c8cd3ba5398723de4a5a2635c093b37980a13c7b92f03fd",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_idle",
+        "seconds": 3.2,
+        "loop": true,
+        "channels": 28,
+        "changingNonBodyChannels": 18,
+        "maxSampledVertexDelta": 0.42351,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_travel.glb": {
+    "bytes": 555712,
+    "sha256": "ac52a76639e5202874c3b2820ec3bca8f763ff873d8e4fd344f020d24a95ff79",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_travel",
+        "seconds": 0.8,
+        "loop": true,
+        "channels": 28,
+        "changingNonBodyChannels": 21,
+        "maxSampledVertexDelta": 0.53673,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": 0
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_alert.glb": {
+    "bytes": 553312,
+    "sha256": "4071ef26271c4eb12f8f56e85033240027fa7cfb8479f6623a6180b52e0cfdb3",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_alert",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 0.85393,
+        "minimumSampledHeight": 0.00277,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_entrance.glb": {
+    "bytes": 560528,
+    "sha256": "2fc4109426a34aad6d575a34b44fca457fa848a18ccdeddd797b05ba21b87d32",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_entrance",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 2.00109,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_attack.glb": {
+    "bytes": 556516,
+    "sha256": "5b43d83d9ec91c94c0eb0c256ededf87187d6180ce9b5e637fa74b6297969f42",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_attack",
+        "seconds": 0.86667,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 1.43043,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_hit.glb": {
+    "bytes": 550908,
+    "sha256": "30c468a68b39164771aabc20ef1047c4a2901b979bf6e5d92ff9b5056b58c58c",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_hit",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 26,
+        "maxSampledVertexDelta": 0.93622,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_guard.glb": {
+    "bytes": 560524,
+    "sha256": "0274be9adb3fe5770f4c76ce127cf51391ecbdfcc328b243c29fe48f1c900f6f",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_guard",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 0.78682,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_tired.glb": {
+    "bytes": 558924,
+    "sha256": "15f5a5747098e66e076b49385b125b9211537259d8fffcca2a8c3d8628d4d212",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_tired",
+        "seconds": 1.06667,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 26,
+        "maxSampledVertexDelta": 0.90491,
+        "minimumSampledHeight": 0.00282,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_resistance.glb": {
+    "bytes": 553316,
+    "sha256": "6528bfc38d3099cdc13e959c0218437d1c2b7c0423c9554348e2846028d87eb5",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_resistance",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 25,
+        "maxSampledVertexDelta": 0.97035,
+        "minimumSampledHeight": 0.003,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/cindlet/cindlet_happy.glb": {
+    "bytes": 561324,
+    "sha256": "10a9008d8f650a25319591fcaa10ea9acc8e8ec5e129fc9570d9f7e396cbaf7a",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3284
+    },
+    "bindBounds": {
+      "min": [
+        -1.20201,
+        0,
+        -2.44134
+      ],
+      "max": [
+        1.20201,
+        2.494,
+        2.0699
+      ]
+    },
+    "dimensions": [
+      2.40402,
+      2.494,
+      4.51124
+    ],
+    "meshInstances": 12,
+    "triangles": 17408,
+    "riggedMeshes": 12,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "tail",
+      "curl",
+      "hind_R",
+      "hind_R_paw",
+      "fore_R",
+      "fore_R_paw",
+      "hind_L",
+      "hind_L_paw",
+      "fore_L",
+      "fore_L_paw",
+      "plate_0",
+      "plate_1",
+      "plate_2"
+    ],
+    "clips": [
+      {
+        "name": "cindlet_happy",
+        "seconds": 1.26667,
+        "loop": false,
+        "channels": 28,
+        "changingNonBodyChannels": 26,
+        "maxSampledVertexDelta": 1.37811,
+        "minimumSampledHeight": 0.00299,
+        "loopEndError": null
+      }
+    ]
+  },
+  "exports/creatures/cragjaw.glb": {
+    "bytes": 331260,
+    "sha256": "ef9567e0fa7c1f6de075ac83749b9d51835ffff2e0cef4f788e9a2715674b8cf",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 5832
+    },
+    "bindBounds": {
+      "min": [
+        -2.84224,
+        0,
+        -10.565
+      ],
+      "max": [
+        2.84479,
+        5.39984,
+        6.663
+      ]
+    },
+    "dimensions": [
+      5.68703,
+      5.39984,
+      17.228
+    ],
+    "meshInstances": 10,
+    "triangles": 15904,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/creatures/riftwing.glb": {
+    "bytes": 499316,
+    "sha256": "51ff65d8e8f37b103d94a7ad1f0b62af1400c55d8f32a391092cd2a138b84ba1",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_idle",
+        "seconds": 3.2,
+        "loop": true,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.16327,
+        "minimumSampledHeight": 0.53273,
+        "loopEndError": 0,
+        "studioTrack": "animations/riftwing/riftwing_idle.glb"
+      },
+      {
+        "name": "riftwing_travel",
+        "seconds": 1,
+        "loop": true,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 2.31195,
+        "minimumSampledHeight": 0.2054,
+        "loopEndError": 0,
+        "studioTrack": "animations/riftwing/riftwing_travel.glb"
+      },
+      {
+        "name": "riftwing_alert",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 2.71048,
+        "minimumSampledHeight": 0.23217,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_alert.glb"
+      },
+      {
+        "name": "riftwing_entrance",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.49268,
+        "minimumSampledHeight": 0.25968,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_entrance.glb"
+      },
+      {
+        "name": "riftwing_attack",
+        "seconds": 0.86667,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 4.37244,
+        "minimumSampledHeight": 0.20772,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_attack.glb"
+      },
+      {
+        "name": "riftwing_hit",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 2.84176,
+        "minimumSampledHeight": 0.206,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_hit.glb"
+      },
+      {
+        "name": "riftwing_guard",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 4.07534,
+        "minimumSampledHeight": 0.63906,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_guard.glb"
+      },
+      {
+        "name": "riftwing_tired",
+        "seconds": 1.06667,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 3.91325,
+        "minimumSampledHeight": 0.081,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_tired.glb"
+      },
+      {
+        "name": "riftwing_resistance",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.05894,
+        "minimumSampledHeight": 0.206,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_resistance.glb"
+      },
+      {
+        "name": "riftwing_happy",
+        "seconds": 1.26667,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.22495,
+        "minimumSampledHeight": 0.20602,
+        "loopEndError": null,
+        "studioTrack": "animations/riftwing/riftwing_happy.glb"
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_idle.glb": {
+    "bytes": 417752,
+    "sha256": "0418a3698e8fd3bf01b1ca788b66d2cfddda860bf5506faaea7e1846c8678c83",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_idle",
+        "seconds": 3.2,
+        "loop": true,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.16327,
+        "minimumSampledHeight": 0.53273,
+        "loopEndError": 0
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_travel.glb": {
+    "bytes": 403208,
+    "sha256": "6bb5fa19ab1d7696146a06fafa09fe075e6953fce330b92ecde5a4f411ea46db",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_travel",
+        "seconds": 1,
+        "loop": true,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 2.31195,
+        "minimumSampledHeight": 0.2054,
+        "loopEndError": 0
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_alert.glb": {
+    "bytes": 400584,
+    "sha256": "e6b250ed8c5a5114e628e0b2bd9f39b40a040ff8cdd048dc531e5dc321a8d080",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_alert",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 2.71048,
+        "minimumSampledHeight": 0.23217,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_entrance.glb": {
+    "bytes": 404548,
+    "sha256": "1617d8236bb79c7c947a5c7cdeb9403e63492a28eccd45ed6c3613472dc05018",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_entrance",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.49268,
+        "minimumSampledHeight": 0.25968,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_attack.glb": {
+    "bytes": 402348,
+    "sha256": "46b73d9ef4b5611d2ae24e59730f8dac297a9aa49943225c6ce56a771f7a7cb2",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_attack",
+        "seconds": 0.86667,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 4.37244,
+        "minimumSampledHeight": 0.20772,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_hit.glb": {
+    "bytes": 399260,
+    "sha256": "58fba4bbc711e835cfb74bad3200e9362a382fb35c961e2884a7e7f98ce0f655",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_hit",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 2.84176,
+        "minimumSampledHeight": 0.206,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_guard.glb": {
+    "bytes": 404548,
+    "sha256": "777b05bd781d1cbe457e837fd5e7da2af2a483f9e595554585bcc722bb40acdb",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_guard",
+        "seconds": 1.2,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 4.07534,
+        "minimumSampledHeight": 0.63906,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_tired.glb": {
+    "bytes": 403668,
+    "sha256": "1ba3740f98ac4534e5e6b467ca35cae2825da11bedb9e48a83c5d43dfa8d2a3a",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_tired",
+        "seconds": 1.06667,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 12,
+        "maxSampledVertexDelta": 3.91325,
+        "minimumSampledHeight": 0.081,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_resistance.glb": {
+    "bytes": 400588,
+    "sha256": "1ce9b2294a0d56aca6dd216da7e1f246c95dce28d06c6e40a839ef60d2d54885",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_resistance",
+        "seconds": 0.6,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.05894,
+        "minimumSampledHeight": 0.206,
+        "loopEndError": null
+      }
+    ]
+  },
+  "animations/riftwing/riftwing_happy.glb": {
+    "bytes": 404988,
+    "sha256": "9a4826075c0053372b2735145623a9097cfc6167e497e887d14f2f2be401c3f1",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4592
+    },
+    "bindBounds": {
+      "min": [
+        -3.53,
+        1.03101,
+        -5.619
+      ],
+      "max": [
+        3.53,
+        2.962,
+        1.71
+      ]
+    },
+    "dimensions": [
+      7.06,
+      1.93099,
+      7.329
+    ],
+    "meshInstances": 8,
+    "triangles": 12700,
+    "riggedMeshes": 8,
+    "bones": [
+      "root",
+      "body",
+      "head",
+      "eyes",
+      "crest",
+      "wing_R",
+      "fan_R",
+      "wing_L",
+      "fan_L",
+      "tail_0",
+      "tail_1",
+      "tail_2",
+      "tail_3",
+      "tail_4"
+    ],
+    "clips": [
+      {
+        "name": "riftwing_happy",
+        "seconds": 1.26667,
+        "loop": false,
+        "channels": 14,
+        "changingNonBodyChannels": 11,
+        "maxSampledVertexDelta": 3.22495,
+        "minimumSampledHeight": 0.20602,
+        "loopEndError": null
+      }
+    ]
+  },
+  "exports/creatures/lumenhart.glb": {
+    "bytes": 340748,
+    "sha256": "ff60294005832b8d72d2c2220eadca836baab6acbf906a1336ff80be470cef79",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4664
+    },
+    "bindBounds": {
+      "min": [
+        -1.202,
+        0.003,
+        -3.211
+      ],
+      "max": [
+        1.202,
+        5.573,
+        2.99404
+      ]
+    },
+    "dimensions": [
+      2.404,
+      5.57,
+      6.20504
+    ],
+    "meshInstances": 11,
+    "triangles": 16458,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/creatures/rinsecoon.glb": {
+    "bytes": 354716,
+    "sha256": "0c5bff325c8d569ed74a11e30019f9d6ca186cc25be440dd7884f4b79dcf49de",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4600
+    },
+    "bindBounds": {
+      "min": [
+        -1.2201,
+        0,
+        -1.6261
+      ],
+      "max": [
+        2.01535,
+        2.66886,
+        1.15481
+      ]
+    },
+    "dimensions": [
+      3.23545,
+      2.66886,
+      2.7809
+    ],
+    "meshInstances": 12,
+    "triangles": 17162,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/creatures/kettlecrow.glb": {
+    "bytes": 272140,
+    "sha256": "d23745386ba1c270ccaefa2dde91179b9e75c2e898bbbb26aa1173b0ad8c0a7a",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3504
+    },
+    "bindBounds": {
+      "min": [
+        -1.15123,
+        0.00568,
+        -2.342
+      ],
+      "max": [
+        1.15123,
+        3.069,
+        2.42884
+      ]
+    },
+    "dimensions": [
+      2.30245,
+      3.06332,
+      4.77084
+    ],
+    "meshInstances": 9,
+    "triangles": 13126,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/creatures/red_panda.glb": {
+    "bytes": 365988,
+    "sha256": "3afb84e82b00aa941a64832fecdecead673546d67d02c1db816b8dd464006603",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3848
+    },
+    "bindBounds": {
+      "min": [
+        -1.19935,
+        -0.00324,
+        -4.55098
+      ],
+      "max": [
+        2.817,
+        2.69882,
+        2.63713
+      ]
+    },
+    "dimensions": [
+      4.01635,
+      2.70206,
+      7.18811
+    ],
+    "meshInstances": 9,
+    "triangles": 17772,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/creatures/roninlynx.glb": {
+    "bytes": 368428,
+    "sha256": "076c076784974cebed18363a254039622ba2aa9301fd19cf7364095f178fb6f0",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 5456
+    },
+    "bindBounds": {
+      "min": [
+        -1.49554,
+        0,
+        -5.09094
+      ],
+      "max": [
+        2.0204,
+        4.527,
+        3.62271
+      ]
+    },
+    "dimensions": [
+      3.51594,
+      4.527,
+      8.71365
+    ],
+    "meshInstances": 10,
+    "triangles": 17820,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/boulder.glb": {
+    "bytes": 14800,
+    "sha256": "f9f251bf0fa63c3f48b713b3f2178b1e09a5d61059c4b2c880c393010e7da4ca",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 660
+    },
+    "bindBounds": {
+      "min": [
+        -3.12625,
+        -0.77509,
+        -1.96084
+      ],
+      "max": [
+        2.56894,
+        2.67208,
+        2.57551
+      ]
+    },
+    "dimensions": [
+      5.69519,
+      3.44717,
+      4.53635
+    ],
+    "meshInstances": 1,
+    "triangles": 660,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/bridge.glb": {
+    "bytes": 124348,
+    "sha256": "ed81c33e60758e0d5a4f0c29d73f77204a1dc61ea1d999cac173b9dca14393e1",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 5860
+    },
+    "bindBounds": {
+      "min": [
+        -5.323,
+        -1.641,
+        -11.08991
+      ],
+      "max": [
+        5.323,
+        3.403,
+        11.12057
+      ]
+    },
+    "dimensions": [
+      10.646,
+      5.044,
+      22.21048
+    ],
+    "meshInstances": 1,
+    "triangles": 5860,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/dock.glb": {
+    "bytes": 63908,
+    "sha256": "135c0d9e92f6ff4c1f587420d4ce4bd1e99d31df4ce8b5d2c4a5315238aa754f",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2904
+    },
+    "bindBounds": {
+      "min": [
+        -7.2,
+        -2.64,
+        -11.6005
+      ],
+      "max": [
+        7.2,
+        2.541,
+        12.3335
+      ]
+    },
+    "dimensions": [
+      14.4,
+      5.181,
+      23.934
+    ],
+    "meshInstances": 2,
+    "triangles": 2968,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/fence.glb": {
+    "bytes": 14444,
+    "sha256": "2d7ddd37b7fe9635d076d8bb4983f991e8256cd8e2ee4623d10edba535f17506",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 648
+    },
+    "bindBounds": {
+      "min": [
+        -2.7065,
+        -0.25135,
+        -0.293
+      ],
+      "max": [
+        2.7065,
+        2.202,
+        0.3305
+      ]
+    },
+    "dimensions": [
+      5.413,
+      2.45335,
+      0.6235
+    ],
+    "meshInstances": 1,
+    "triangles": 648,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/field_camp.glb": {
+    "bytes": 388936,
+    "sha256": "c37385d239d9379a828f1b1fbbee4f4e46eee35f2e3d79bc2a30138524a4eb37",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 17936
+    },
+    "bindBounds": {
+      "min": [
+        -8.74519,
+        -0.549,
+        -7.907
+      ],
+      "max": [
+        8.74519,
+        13.615,
+        10.6065
+      ]
+    },
+    "dimensions": [
+      17.49037,
+      14.164,
+      18.5135
+    ],
+    "meshInstances": 3,
+    "triangles": 18852,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/field_capsule.glb": {
+    "bytes": 149744,
+    "sha256": "c2a9140300be38e646adb34cd1174577de282b9e6864819cf053312c13c6e731",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 1928
+    },
+    "bindBounds": {
+      "min": [
+        -0.66177,
+        0.001,
+        -0.54219
+      ],
+      "max": [
+        0.66177,
+        1.386,
+        0.63923
+      ]
+    },
+    "dimensions": [
+      1.32354,
+      1.385,
+      1.18141
+    ],
+    "meshInstances": 6,
+    "triangles": 4656,
+    "riggedMeshes": 6,
+    "bones": [
+      "root",
+      "core",
+      "shutter_R",
+      "shutter_L"
+    ],
+    "clips": [
+      {
+        "name": "field_capsule_open",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 2,
+        "changingNonBodyChannels": 2,
+        "maxSampledVertexDelta": 1.41692,
+        "minimumSampledHeight": 0.001,
+        "loopEndError": null
+      },
+      {
+        "name": "field_capsule_close",
+        "seconds": 0.4,
+        "loop": false,
+        "channels": 2,
+        "changingNonBodyChannels": 2,
+        "maxSampledVertexDelta": 1.41692,
+        "minimumSampledHeight": 0.001,
+        "loopEndError": null
+      }
+    ]
+  },
+  "exports/environment/inspection_circle.glb": {
+    "bytes": 276988,
+    "sha256": "f4f8addc2b548becd8f6849c01fd2a9ce0127da499f68fd15acc808d6fb51b3e",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 2628
+    },
+    "bindBounds": {
+      "min": [
+        -5.027,
+        -0.819,
+        -5.027
+      ],
+      "max": [
+        5.027,
+        0.86,
+        5.027
+      ]
+    },
+    "dimensions": [
+      10.054,
+      1.679,
+      10.054
+    ],
+    "meshInstances": 12,
+    "triangles": 12944,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/scale_figure.glb": {
+    "bytes": 147148,
+    "sha256": "3a7a14f606b2ee33ee0d43af6e307bd8abca9121c6dcaff52a8741c125c577f4",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 1432
+    },
+    "bindBounds": {
+      "min": [
+        -1.064,
+        0.005,
+        -0.80137
+      ],
+      "max": [
+        1.064,
+        5,
+        0.64635
+      ]
+    },
+    "dimensions": [
+      2.128,
+      4.995,
+      1.44772
+    ],
+    "meshInstances": 6,
+    "triangles": 4428,
+    "riggedMeshes": 6,
+    "bones": [
+      "root",
+      "trunk",
+      "arm_R",
+      "leg_R",
+      "shin_R",
+      "arm_L",
+      "leg_L",
+      "shin_L"
+    ],
+    "clips": [
+      {
+        "name": "scale_figure_walk",
+        "seconds": 0.73333,
+        "loop": false,
+        "channels": 8,
+        "changingNonBodyChannels": 8,
+        "maxSampledVertexDelta": 1.76469,
+        "minimumSampledHeight": -0.07099,
+        "loopEndError": null
+      }
+    ]
+  },
+  "exports/environment/sunmeadow.glb": {
+    "bytes": 3661936,
+    "sha256": "99e0c037434f6fc43709b40e7410b04de24d2746a79cb1363cf559d4432535eb",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 17936
+    },
+    "bindBounds": {
+      "min": [
+        -199.5,
+        -8.6904,
+        -199.5
+      ],
+      "max": [
+        199.5,
+        49.17396,
+        199.5
+      ]
+    },
+    "dimensions": [
+      399,
+      57.86437,
+      399
+    ],
+    "meshInstances": 1691,
+    "triangles": 1184462,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/tall_grass.glb": {
+    "bytes": 11344,
+    "sha256": "dc703e40d5cd74c21ee47b6b12ac472e2e40158b208601b99ad90a50876b8b5b",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 456
+    },
+    "bindBounds": {
+      "min": [
+        -2.35395,
+        -0.16952,
+        -1.39309
+      ],
+      "max": [
+        2.17301,
+        3.19189,
+        1.99177
+      ]
+    },
+    "dimensions": [
+      4.52696,
+      3.3614,
+      3.38486
+    ],
+    "meshInstances": 1,
+    "triangles": 456,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/tree_0.glb": {
+    "bytes": 74472,
+    "sha256": "149b70a2b46407d8a1f0761bc780bebed8eb513daae83c770989cfcecf53dc0d",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 3526
+    },
+    "bindBounds": {
+      "min": [
+        -6.09729,
+        -0.66,
+        -5.31135
+      ],
+      "max": [
+        5.65485,
+        13.14152,
+        5.01514
+      ]
+    },
+    "dimensions": [
+      11.75214,
+      13.80152,
+      10.32649
+    ],
+    "meshInstances": 1,
+    "triangles": 3526,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  },
+  "exports/environment/woodland_gate.glb": {
+    "bytes": 101964,
+    "sha256": "6c0497a432f1fe66556dd10d4081b533e03c6731d6c1a5d83a18dc23224b2acc",
+    "gltfValidator": {
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    "threeLoader": "passed",
+    "topology": {
+      "openEdges": 0,
+      "multiEdges": 0,
+      "weightedRoot": 0,
+      "largestPrimitive": 4936
+    },
+    "bindBounds": {
+      "min": [
+        -9.66691,
+        -1,
+        -1.64179
+      ],
+      "max": [
+        9.66691,
+        11.7285,
+        1.64179
+      ]
+    },
+    "dimensions": [
+      19.33383,
+      12.7285,
+      3.28357
+    ],
+    "meshInstances": 1,
+    "triangles": 4936,
+    "riggedMeshes": 0,
+    "bones": [],
+    "clips": []
+  }
+}

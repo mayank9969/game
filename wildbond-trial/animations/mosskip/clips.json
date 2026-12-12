@@ -1,0 +1,112 @@
+[
+  {
+    "name": "mosskip_idle",
+    "seconds": 3.2,
+    "loop": true,
+    "single": "animations/mosskip/mosskip_idle.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 96,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_travel",
+    "seconds": 0.8,
+    "loop": true,
+    "single": "animations/mosskip/mosskip_travel.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 24,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_alert",
+    "seconds": 0.6,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_alert.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 18,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_entrance",
+    "seconds": 1.2,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_entrance.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 36,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_attack",
+    "seconds": 0.866667,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_attack.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 26,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_hit",
+    "seconds": 0.4,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_hit.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 12,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_guard",
+    "seconds": 1.2,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_guard.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 36,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_tired",
+    "seconds": 1.066667,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_tired.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 32,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_resistance",
+    "seconds": 0.6,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_resistance.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 18,
+    "inPlace": true
+  },
+  {
+    "name": "mosskip_happy",
+    "seconds": 1.266667,
+    "loop": false,
+    "single": "animations/mosskip/mosskip_happy.glb",
+    "embedded": "exports/creatures/mosskip.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 38,
+    "inPlace": true
+  }
+]

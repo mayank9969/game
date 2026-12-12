@@ -1,0 +1,3038 @@
+{
+  "title": "Wildbond Island | Asset and animation trial",
+  "format": "glTF 2.0 binary",
+  "coordinates": {
+    "unit": "1 design unit = 1 intended stud; no Studio measurement yet",
+    "up": "+Y",
+    "front": "+Z",
+    "root": "ground projection at (0,0,0); Riftwing includes air gap",
+    "dimensions": "X width, Y height, Z depth; rest mesh AABB without air gap"
+  },
+  "creatures": [
+    {
+      "id": "mosskip",
+      "number": 1,
+      "name": "Mosskip",
+      "type": "Plant",
+      "species": "Seedpod",
+      "target": "2.5 studs total",
+      "pilot": true,
+      "source": "source/creatures/mosskip.blend",
+      "authoring": "source/mosskip.mjs",
+      "export": "exports/creatures/mosskip.glb",
+      "status": "Animation pilot",
+      "dimensions": [
+        2.22429,
+        2.57952,
+        2.314
+      ],
+      "bounds": {
+        "min": [
+          -1.12425,
+          0.005,
+          -1.03
+        ],
+        "max": [
+          1.10004,
+          2.58452,
+          1.284
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 13,
+      "triangleCount": 14340,
+      "materials": [
+        {
+          "name": "Honey roots",
+          "linearBaseColor": [
+            0.65837,
+            0.31399,
+            0.06663,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Spring husk",
+          "linearBaseColor": [
+            0.25016,
+            0.5972,
+            0.03955,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Lime rind",
+          "linearBaseColor": [
+            0.48515,
+            0.78354,
+            0.06663,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Pear cream",
+          "linearBaseColor": [
+            0.8388,
+            0.93011,
+            0.25818,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Apricot",
+          "linearBaseColor": [
+            1,
+            0.30947,
+            0.16203,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Stalk",
+          "linearBaseColor": [
+            0.08228,
+            0.37124,
+            0.03071,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Cocoa",
+          "linearBaseColor": [
+            0.08022,
+            0.01681,
+            0.03689,
+            1
+          ],
+          "roughness": 0.28,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Chestnut",
+          "linearBaseColor": [
+            0.46208,
+            0.0999,
+            0.02315,
+            1
+          ],
+          "roughness": 0.28,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Espresso",
+          "linearBaseColor": [
+            0.0319,
+            0.01033,
+            0.02217,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        },
+        {
+          "name": "Tongue",
+          "linearBaseColor": [
+            0.94731,
+            0.16513,
+            0.0999,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Umbrella",
+          "linearBaseColor": [
+            0.00802,
+            0.37124,
+            0.08438,
+            1
+          ],
+          "roughness": 0.58,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Midrib",
+          "linearBaseColor": [
+            0.32778,
+            0.68669,
+            0.04971,
+            1
+          ],
+          "roughness": 0.55,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "skinned custom skeleton",
+        "boneCount": 11,
+        "bones": [
+          "root",
+          "body",
+          "head",
+          "eyes",
+          "stem",
+          "leaf",
+          "leaf_tip",
+          "hind_R",
+          "fore_R",
+          "hind_L",
+          "fore_L"
+        ]
+      },
+      "clips": [
+        {
+          "name": "mosskip_idle",
+          "seconds": 3.2,
+          "loop": true,
+          "channels": 15,
+          "changingNonBodyChannels": 13,
+          "maxSampledVertexDelta": 0.32352,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": 0,
+          "studioTrack": "animations/mosskip/mosskip_idle.glb"
+        },
+        {
+          "name": "mosskip_travel",
+          "seconds": 0.8,
+          "loop": true,
+          "channels": 15,
+          "changingNonBodyChannels": 12,
+          "maxSampledVertexDelta": 0.59551,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": 0,
+          "studioTrack": "animations/mosskip/mosskip_travel.glb"
+        },
+        {
+          "name": "mosskip_alert",
+          "seconds": 0.6,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 12,
+          "maxSampledVertexDelta": 1.04073,
+          "minimumSampledHeight": 0.00241,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_alert.glb"
+        },
+        {
+          "name": "mosskip_entrance",
+          "seconds": 1.2,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 12,
+          "maxSampledVertexDelta": 1.85414,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_entrance.glb"
+        },
+        {
+          "name": "mosskip_attack",
+          "seconds": 0.86667,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 12,
+          "maxSampledVertexDelta": 1.22213,
+          "minimumSampledHeight": 0.00203,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_attack.glb"
+        },
+        {
+          "name": "mosskip_hit",
+          "seconds": 0.4,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 13,
+          "maxSampledVertexDelta": 1.02665,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_hit.glb"
+        },
+        {
+          "name": "mosskip_guard",
+          "seconds": 1.2,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 12,
+          "maxSampledVertexDelta": 1.10689,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_guard.glb"
+        },
+        {
+          "name": "mosskip_tired",
+          "seconds": 1.06667,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 13,
+          "maxSampledVertexDelta": 1.18597,
+          "minimumSampledHeight": 0.00266,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_tired.glb"
+        },
+        {
+          "name": "mosskip_resistance",
+          "seconds": 0.6,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 12,
+          "maxSampledVertexDelta": 0.94502,
+          "minimumSampledHeight": -0.00015,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_resistance.glb"
+        },
+        {
+          "name": "mosskip_happy",
+          "seconds": 1.26667,
+          "loop": false,
+          "channels": 15,
+          "changingNonBodyChannels": 13,
+          "maxSampledVertexDelta": 1.2366,
+          "minimumSampledHeight": 0.00244,
+          "loopEndError": null,
+          "studioTrack": "animations/mosskip/mosskip_happy.glb"
+        }
+      ],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 2980,
+        "clipSampling": "13 poses per clip, measured skinned displacement, stationary root, one-clip equivalents checked",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 2,
+          "meshObjects": 1,
+          "joints": 11,
+          "actions": [
+            "mosskip_alert",
+            "mosskip_attack",
+            "mosskip_entrance",
+            "mosskip_guard",
+            "mosskip_happy",
+            "mosskip_hit",
+            "mosskip_idle",
+            "mosskip_resistance",
+            "mosskip_tired",
+            "mosskip_travel"
+          ],
+          "materials": 13,
+          "activeAction": "mosskip_idle",
+          "maxVertexDeltaFrames0_9": 0.19279
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "unverified",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "pebblip",
+      "number": 2,
+      "name": "Pebblip",
+      "type": "Water",
+      "species": "Tidepool",
+      "target": "2.5 studs total",
+      "pilot": false,
+      "source": "source/creatures/pebblip.blend",
+      "authoring": "source/pebblip.mjs",
+      "export": "exports/creatures/pebblip.glb",
+      "status": "Model review — animation pending",
+      "dimensions": [
+        3.29114,
+        2.55952,
+        4.90292
+      ],
+      "bounds": {
+        "min": [
+          -1.64557,
+          -0.00752,
+          -2.944
+        ],
+        "max": [
+          1.64557,
+          2.552,
+          1.95892
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 13,
+      "triangleCount": 16980,
+      "materials": [
+        {
+          "name": "Aquamarine",
+          "linearBaseColor": [
+            0.0075,
+            0.55201,
+            0.47353,
+            1
+          ],
+          "roughness": 0.61,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Buttermilk",
+          "linearBaseColor": [
+            1,
+            0.87137,
+            0.57112,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Triton blue",
+          "linearBaseColor": [
+            0.01033,
+            0.3467,
+            0.49102,
+            1
+          ],
+          "roughness": 0.59,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Deep lagoon",
+          "linearBaseColor": [
+            0.00857,
+            0.12477,
+            0.31855,
+            1
+          ],
+          "roughness": 0.53,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "River stone",
+          "linearBaseColor": [
+            0.13287,
+            0.2462,
+            0.37626,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Soft slate",
+          "linearBaseColor": [
+            0.37124,
+            0.53948,
+            0.62396,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Hot spring",
+          "linearBaseColor": [
+            0.01681,
+            0.80695,
+            0.84687,
+            1
+          ],
+          "roughness": 0.19,
+          "metallic": 0,
+          "emissive": [
+            0.00218,
+            0.1049,
+            0.11009
+          ]
+        },
+        {
+          "name": "Ripples",
+          "linearBaseColor": [
+            0.39676,
+            0.95597,
+            1,
+            1
+          ],
+          "roughness": 0.26,
+          "metallic": 0,
+          "emissive": [
+            0.05555,
+            0.13384,
+            0.14
+          ]
+        },
+        {
+          "name": "Cultured pearl",
+          "linearBaseColor": [
+            1,
+            0.9131,
+            0.93869,
+            1
+          ],
+          "roughness": 0.17,
+          "metallic": 0,
+          "emissive": [
+            0.1,
+            0.09131,
+            0.09387
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        },
+        {
+          "name": "Lid",
+          "linearBaseColor": [
+            0.00913,
+            0.00561,
+            0.02217,
+            1
+          ],
+          "roughness": 0.5,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Seaglass",
+          "linearBaseColor": [
+            0.8388,
+            1,
+            0.23074,
+            1
+          ],
+          "roughness": 0.32,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Night Ink",
+          "linearBaseColor": [
+            0.01521,
+            0.01096,
+            0.0319,
+            1
+          ],
+          "roughness": 0.48,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "static",
+        "boneCount": 0,
+        "bones": []
+      },
+      "clips": [],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 5080,
+        "clipSampling": "not applicable",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 1,
+          "meshObjects": 1,
+          "joints": 0,
+          "actions": [],
+          "materials": 13
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "not applicable",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "cindlet",
+      "number": 3,
+      "name": "Cindlet",
+      "type": "Fire",
+      "species": "Bellows",
+      "target": "2.5 studs total",
+      "pilot": true,
+      "source": "source/creatures/cindlet.blend",
+      "authoring": "source/cindlet.mjs",
+      "export": "exports/creatures/cindlet.glb",
+      "status": "Animation pilot",
+      "dimensions": [
+        2.40402,
+        2.494,
+        4.51124
+      ],
+      "bounds": {
+        "min": [
+          -1.20201,
+          0,
+          -2.44134
+        ],
+        "max": [
+          1.20201,
+          2.494,
+          2.0699
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 12,
+      "triangleCount": 17408,
+      "materials": [
+        {
+          "name": "Kiln ceramic",
+          "linearBaseColor": [
+            0.05286,
+            0.0382,
+            0.06125,
+            1
+          ],
+          "roughness": 0.65,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Glazed cinder",
+          "linearBaseColor": [
+            0.02122,
+            0.01681,
+            0.03955,
+            1
+          ],
+          "roughness": 0.45,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Terracotta",
+          "linearBaseColor": [
+            0.55834,
+            0.0648,
+            0.03071,
+            1
+          ],
+          "roughness": 0.6,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Red ochre",
+          "linearBaseColor": [
+            0.83077,
+            0.11954,
+            0.03955,
+            1
+          ],
+          "roughness": 0.57,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Bellows",
+          "linearBaseColor": [
+            1,
+            0.13843,
+            0.01229,
+            1
+          ],
+          "roughness": 0.49,
+          "metallic": 0,
+          "emissive": [
+            0.052,
+            0.0072,
+            0.00064
+          ]
+        },
+        {
+          "name": "Amber vent",
+          "linearBaseColor": [
+            1,
+            0.43966,
+            0.0137,
+            1
+          ],
+          "roughness": 0.45,
+          "metallic": 0,
+          "emissive": [
+            0.46,
+            0.20224,
+            0.0063
+          ]
+        },
+        {
+          "name": "Fired apricot",
+          "linearBaseColor": [
+            1,
+            0.32778,
+            0.09084,
+            1
+          ],
+          "roughness": 0.52,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Lid",
+          "linearBaseColor": [
+            0.00913,
+            0.00561,
+            0.02217,
+            1
+          ],
+          "roughness": 0.5,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Dark cherry",
+          "linearBaseColor": [
+            0.05286,
+            0.00651,
+            0.02217,
+            1
+          ],
+          "roughness": 0.22,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        },
+        {
+          "name": "Night Ink",
+          "linearBaseColor": [
+            0.01521,
+            0.01096,
+            0.0319,
+            1
+          ],
+          "roughness": 0.48,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Buttermilk",
+          "linearBaseColor": [
+            1,
+            0.87137,
+            0.57112,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "skinned custom skeleton",
+        "boneCount": 17,
+        "bones": [
+          "root",
+          "body",
+          "head",
+          "eyes",
+          "tail",
+          "curl",
+          "hind_R",
+          "hind_R_paw",
+          "fore_R",
+          "fore_R_paw",
+          "hind_L",
+          "hind_L_paw",
+          "fore_L",
+          "fore_L_paw",
+          "plate_0",
+          "plate_1",
+          "plate_2"
+        ]
+      },
+      "clips": [
+        {
+          "name": "cindlet_idle",
+          "seconds": 3.2,
+          "loop": true,
+          "channels": 28,
+          "changingNonBodyChannels": 18,
+          "maxSampledVertexDelta": 0.42351,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": 0,
+          "studioTrack": "animations/cindlet/cindlet_idle.glb"
+        },
+        {
+          "name": "cindlet_travel",
+          "seconds": 0.8,
+          "loop": true,
+          "channels": 28,
+          "changingNonBodyChannels": 21,
+          "maxSampledVertexDelta": 0.53673,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": 0,
+          "studioTrack": "animations/cindlet/cindlet_travel.glb"
+        },
+        {
+          "name": "cindlet_alert",
+          "seconds": 0.6,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 25,
+          "maxSampledVertexDelta": 0.85393,
+          "minimumSampledHeight": 0.00277,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_alert.glb"
+        },
+        {
+          "name": "cindlet_entrance",
+          "seconds": 1.2,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 25,
+          "maxSampledVertexDelta": 2.00109,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_entrance.glb"
+        },
+        {
+          "name": "cindlet_attack",
+          "seconds": 0.86667,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 25,
+          "maxSampledVertexDelta": 1.43043,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_attack.glb"
+        },
+        {
+          "name": "cindlet_hit",
+          "seconds": 0.4,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 26,
+          "maxSampledVertexDelta": 0.93622,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_hit.glb"
+        },
+        {
+          "name": "cindlet_guard",
+          "seconds": 1.2,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 25,
+          "maxSampledVertexDelta": 0.78682,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_guard.glb"
+        },
+        {
+          "name": "cindlet_tired",
+          "seconds": 1.06667,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 26,
+          "maxSampledVertexDelta": 0.90491,
+          "minimumSampledHeight": 0.00282,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_tired.glb"
+        },
+        {
+          "name": "cindlet_resistance",
+          "seconds": 0.6,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 25,
+          "maxSampledVertexDelta": 0.97035,
+          "minimumSampledHeight": 0.003,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_resistance.glb"
+        },
+        {
+          "name": "cindlet_happy",
+          "seconds": 1.26667,
+          "loop": false,
+          "channels": 28,
+          "changingNonBodyChannels": 26,
+          "maxSampledVertexDelta": 1.37811,
+          "minimumSampledHeight": 0.00299,
+          "loopEndError": null,
+          "studioTrack": "animations/cindlet/cindlet_happy.glb"
+        }
+      ],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 3284,
+        "clipSampling": "13 poses per clip, measured skinned displacement, stationary root, one-clip equivalents checked",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 2,
+          "meshObjects": 1,
+          "joints": 17,
+          "actions": [
+            "cindlet_alert",
+            "cindlet_attack",
+            "cindlet_entrance",
+            "cindlet_guard",
+            "cindlet_happy",
+            "cindlet_hit",
+            "cindlet_idle",
+            "cindlet_resistance",
+            "cindlet_tired",
+            "cindlet_travel"
+          ],
+          "materials": 12,
+          "activeAction": "cindlet_idle",
+          "maxVertexDeltaFrames0_9": 0.13571
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "unverified",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "cragjaw",
+      "number": 4,
+      "name": "Cragjaw",
+      "type": "Stone",
+      "species": "Armored predator",
+      "target": "4 studs shoulder",
+      "pilot": false,
+      "source": "source/creatures/cragjaw.blend",
+      "authoring": "source/cragjaw.mjs",
+      "export": "exports/creatures/cragjaw.glb",
+      "status": "Model review — animation pending",
+      "dimensions": [
+        5.68703,
+        5.39984,
+        17.228
+      ],
+      "bounds": {
+        "min": [
+          -2.84224,
+          0,
+          -10.565
+        ],
+        "max": [
+          2.84479,
+          5.39984,
+          6.663
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 10,
+      "triangleCount": 15904,
+      "materials": [
+        {
+          "name": "Basalt",
+          "linearBaseColor": [
+            0.03434,
+            0.03955,
+            0.09084,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Slate belly",
+          "linearBaseColor": [
+            0.17789,
+            0.22697,
+            0.33716,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Deep seams",
+          "linearBaseColor": [
+            0.016,
+            0.01764,
+            0.03689,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Stone claws",
+          "linearBaseColor": [
+            0.81485,
+            0.54572,
+            0.2462,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Indigo granite",
+          "linearBaseColor": [
+            0.07227,
+            0.08228,
+            0.35153,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Stone edge",
+          "linearBaseColor": [
+            0.23455,
+            0.24228,
+            0.58408,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Iron ore",
+          "linearBaseColor": [
+            0.68669,
+            0.12214,
+            0.02217,
+            1
+          ],
+          "roughness": 0.66,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Lid",
+          "linearBaseColor": [
+            0.00913,
+            0.00561,
+            0.02217,
+            1
+          ],
+          "roughness": 0.5,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Nectar",
+          "linearBaseColor": [
+            1,
+            0.521,
+            0.0319,
+            1
+          ],
+          "roughness": 0.4,
+          "metallic": 0,
+          "emissive": [
+            0.08,
+            0.04168,
+            0.00255
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "static",
+        "boneCount": 0,
+        "bones": []
+      },
+      "clips": [],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 5832,
+        "clipSampling": "not applicable",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 1,
+          "meshObjects": 1,
+          "joints": 0,
+          "actions": [],
+          "materials": 10
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "not applicable",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "riftwing",
+      "number": 5,
+      "name": "Riftwing",
+      "type": "Air",
+      "species": "Sky ray",
+      "target": "7 studs span",
+      "pilot": true,
+      "source": "source/creatures/riftwing.blend",
+      "authoring": "source/riftwing.mjs",
+      "export": "exports/creatures/riftwing.glb",
+      "status": "Animation pilot",
+      "dimensions": [
+        7.06,
+        1.93099,
+        7.329
+      ],
+      "bounds": {
+        "min": [
+          -3.53,
+          1.03101,
+          -5.619
+        ],
+        "max": [
+          3.53,
+          2.962,
+          1.71
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 8,
+      "triangleCount": 12700,
+      "materials": [
+        {
+          "name": "Eclipse",
+          "linearBaseColor": [
+            0.05781,
+            0.01444,
+            0.11193,
+            1
+          ],
+          "roughness": 0.53,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Aubergine",
+          "linearBaseColor": [
+            0.02519,
+            0.00802,
+            0.04519,
+            1
+          ],
+          "roughness": 0.56,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Ultraviolet",
+          "linearBaseColor": [
+            0.67244,
+            0.23455,
+            1,
+            1
+          ],
+          "roughness": 0.24,
+          "metallic": 0,
+          "emissive": [
+            0.33286,
+            0.1161,
+            0.495
+          ]
+        },
+        {
+          "name": "Lilac",
+          "linearBaseColor": [
+            0.84687,
+            0.50888,
+            1,
+            1
+          ],
+          "roughness": 0.24,
+          "metallic": 0,
+          "emissive": [
+            0.30487,
+            0.1832,
+            0.36
+          ]
+        },
+        {
+          "name": "Buttermilk",
+          "linearBaseColor": [
+            1,
+            0.87137,
+            0.57112,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Dawn coral",
+          "linearBaseColor": [
+            1,
+            0.11697,
+            0.23074,
+            1
+          ],
+          "roughness": 0.54,
+          "metallic": 0,
+          "emissive": [
+            0.038,
+            0.00444,
+            0.00877
+          ]
+        },
+        {
+          "name": "Twilight gradient",
+          "linearBaseColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.56,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Violet veil",
+          "linearBaseColor": [
+            0.30499,
+            0.08438,
+            0.72306,
+            1
+          ],
+          "roughness": 0.55,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "skinned custom skeleton",
+        "boneCount": 14,
+        "bones": [
+          "root",
+          "body",
+          "head",
+          "eyes",
+          "crest",
+          "wing_R",
+          "fan_R",
+          "wing_L",
+          "fan_L",
+          "tail_0",
+          "tail_1",
+          "tail_2",
+          "tail_3",
+          "tail_4"
+        ]
+      },
+      "clips": [
+        {
+          "name": "riftwing_idle",
+          "seconds": 3.2,
+          "loop": true,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 3.16327,
+          "minimumSampledHeight": 0.53273,
+          "loopEndError": 0,
+          "studioTrack": "animations/riftwing/riftwing_idle.glb"
+        },
+        {
+          "name": "riftwing_travel",
+          "seconds": 1,
+          "loop": true,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 2.31195,
+          "minimumSampledHeight": 0.2054,
+          "loopEndError": 0,
+          "studioTrack": "animations/riftwing/riftwing_travel.glb"
+        },
+        {
+          "name": "riftwing_alert",
+          "seconds": 0.6,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 2.71048,
+          "minimumSampledHeight": 0.23217,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_alert.glb"
+        },
+        {
+          "name": "riftwing_entrance",
+          "seconds": 1.2,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 3.49268,
+          "minimumSampledHeight": 0.25968,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_entrance.glb"
+        },
+        {
+          "name": "riftwing_attack",
+          "seconds": 0.86667,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 4.37244,
+          "minimumSampledHeight": 0.20772,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_attack.glb"
+        },
+        {
+          "name": "riftwing_hit",
+          "seconds": 0.4,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 2.84176,
+          "minimumSampledHeight": 0.206,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_hit.glb"
+        },
+        {
+          "name": "riftwing_guard",
+          "seconds": 1.2,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 4.07534,
+          "minimumSampledHeight": 0.63906,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_guard.glb"
+        },
+        {
+          "name": "riftwing_tired",
+          "seconds": 1.06667,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 12,
+          "maxSampledVertexDelta": 3.91325,
+          "minimumSampledHeight": 0.081,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_tired.glb"
+        },
+        {
+          "name": "riftwing_resistance",
+          "seconds": 0.6,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 3.05894,
+          "minimumSampledHeight": 0.206,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_resistance.glb"
+        },
+        {
+          "name": "riftwing_happy",
+          "seconds": 1.26667,
+          "loop": false,
+          "channels": 14,
+          "changingNonBodyChannels": 11,
+          "maxSampledVertexDelta": 3.22495,
+          "minimumSampledHeight": 0.20602,
+          "loopEndError": null,
+          "studioTrack": "animations/riftwing/riftwing_happy.glb"
+        }
+      ],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 4592,
+        "clipSampling": "13 poses per clip, measured skinned displacement, stationary root, one-clip equivalents checked",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 2,
+          "meshObjects": 1,
+          "joints": 14,
+          "actions": [
+            "riftwing_alert",
+            "riftwing_attack",
+            "riftwing_entrance",
+            "riftwing_guard",
+            "riftwing_happy",
+            "riftwing_hit",
+            "riftwing_idle",
+            "riftwing_resistance",
+            "riftwing_tired",
+            "riftwing_travel"
+          ],
+          "materials": 8,
+          "activeAction": "riftwing_idle",
+          "maxVertexDeltaFrames0_9": 1.16807
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "unverified",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "lumenhart",
+      "number": 6,
+      "name": "Lumenhart",
+      "type": "Light",
+      "species": "Woodland guardian",
+      "target": "5.5 studs total",
+      "pilot": false,
+      "source": "source/creatures/lumenhart.blend",
+      "authoring": "source/lumenhart.mjs",
+      "export": "exports/creatures/lumenhart.glb",
+      "status": "Model review — animation pending",
+      "dimensions": [
+        2.404,
+        5.57,
+        6.20504
+      ],
+      "bounds": {
+        "min": [
+          -1.202,
+          0.003,
+          -3.211
+        ],
+        "max": [
+          1.202,
+          5.573,
+          2.99404
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 11,
+      "triangleCount": 16458,
+      "materials": [
+        {
+          "name": "Moonlit coat",
+          "linearBaseColor": [
+            0.00857,
+            0.02624,
+            0.10462,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Dark hoof",
+          "linearBaseColor": [
+            0.007,
+            0.00857,
+            0.0382,
+            1
+          ],
+          "roughness": 0.43,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Moon gold",
+          "linearBaseColor": [
+            1,
+            0.71569,
+            0.23455,
+            1
+          ],
+          "roughness": 0.47,
+          "metallic": 0.13,
+          "emissive": [
+            0.084,
+            0.06012,
+            0.0197
+          ]
+        },
+        {
+          "name": "Blue myrtle",
+          "linearBaseColor": [
+            0.00802,
+            0.46208,
+            0.47353,
+            1
+          ],
+          "roughness": 0.59,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Starlight",
+          "linearBaseColor": [
+            1,
+            0.88792,
+            0.71569,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Seaglass",
+          "linearBaseColor": [
+            0.17789,
+            0.86316,
+            0.77582,
+            1
+          ],
+          "roughness": 0.47,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Wisteria",
+          "linearBaseColor": [
+            0.45079,
+            0.28315,
+            0.86316,
+            1
+          ],
+          "roughness": 0.52,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Opal",
+          "linearBaseColor": [
+            0.521,
+            1,
+            0.9131,
+            1
+          ],
+          "roughness": 0.22,
+          "metallic": 0,
+          "emissive": [
+            0.17193,
+            0.33,
+            0.30132
+          ]
+        },
+        {
+          "name": "Blue dusk",
+          "linearBaseColor": [
+            0.02217,
+            0.05951,
+            0.19807,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Lid",
+          "linearBaseColor": [
+            0.00913,
+            0.00561,
+            0.02217,
+            1
+          ],
+          "roughness": 0.5,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "static",
+        "boneCount": 0,
+        "bones": []
+      },
+      "clips": [],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 4664,
+        "clipSampling": "not applicable",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 1,
+          "meshObjects": 1,
+          "joints": 0,
+          "actions": [],
+          "materials": 11
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "not applicable",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "rinsecoon",
+      "number": 7,
+      "name": "Rinsecoon",
+      "type": "Water",
+      "species": "Wash raccoon",
+      "target": "2.5 studs total",
+      "pilot": false,
+      "source": "source/creatures/rinsecoon.blend",
+      "authoring": "source/rinsecoon.mjs",
+      "export": "exports/creatures/rinsecoon.glb",
+      "status": "Model review — animation pending",
+      "dimensions": [
+        3.23545,
+        2.66886,
+        2.7809
+      ],
+      "bounds": {
+        "min": [
+          -1.2201,
+          0,
+          -1.6261
+        ],
+        "max": [
+          2.01535,
+          2.66886,
+          1.15481
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 12,
+      "triangleCount": 17162,
+      "materials": [
+        {
+          "name": "Raccoon rings",
+          "linearBaseColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.96,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Indigo mask",
+          "linearBaseColor": [
+            0.01938,
+            0.03434,
+            0.09306,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Mint enamel",
+          "linearBaseColor": [
+            0.09306,
+            0.73046,
+            0.53328,
+            1
+          ],
+          "roughness": 0.376,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Ivory trim",
+          "linearBaseColor": [
+            0.67244,
+            1,
+            0.87962,
+            1
+          ],
+          "roughness": 0.48,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Soapy glass",
+          "linearBaseColor": [
+            0.01764,
+            0.3467,
+            0.71569,
+            1
+          ],
+          "roughness": 0.236,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Suds",
+          "linearBaseColor": [
+            0.28744,
+            0.94731,
+            1,
+            1
+          ],
+          "roughness": 0.314,
+          "metallic": 0,
+          "emissive": [
+            0.03938,
+            0.12978,
+            0.137
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        },
+        {
+          "name": "Buttermilk",
+          "linearBaseColor": [
+            1,
+            0.87137,
+            0.57112,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Signal orange",
+          "linearBaseColor": [
+            1,
+            0.18782,
+            0.05951,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Pewter coat",
+          "linearBaseColor": [
+            0.18447,
+            0.29614,
+            0.37124,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Night Ink",
+          "linearBaseColor": [
+            0.01521,
+            0.01096,
+            0.0319,
+            1
+          ],
+          "roughness": 0.48,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Lid",
+          "linearBaseColor": [
+            0.00913,
+            0.00561,
+            0.02217,
+            1
+          ],
+          "roughness": 0.5,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "static",
+        "boneCount": 0,
+        "bones": []
+      },
+      "clips": [],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 4600,
+        "clipSampling": "not applicable",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 1,
+          "meshObjects": 1,
+          "joints": 0,
+          "actions": [],
+          "materials": 12
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "not applicable",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "kettlecrow",
+      "number": 8,
+      "name": "Kettlecrow",
+      "type": "Steam",
+      "species": "Kettle bird",
+      "target": "3 studs total",
+      "pilot": false,
+      "source": "source/creatures/kettlecrow.blend",
+      "authoring": "source/kettlecrow.mjs",
+      "export": "exports/creatures/kettlecrow.glb",
+      "status": "Model review — animation pending",
+      "dimensions": [
+        2.30245,
+        3.06332,
+        4.77084
+      ],
+      "bounds": {
+        "min": [
+          -1.15123,
+          0.00568,
+          -2.342
+        ],
+        "max": [
+          1.15123,
+          3.069,
+          2.42884
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 9,
+      "triangleCount": 13126,
+      "materials": [
+        {
+          "name": "Blue steel",
+          "linearBaseColor": [
+            0.007,
+            0.01521,
+            0.03955,
+            1
+          ],
+          "roughness": 0.428,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Blue-black feather",
+          "linearBaseColor": [
+            0.00972,
+            0.01521,
+            0.04817,
+            1
+          ],
+          "roughness": 0.686,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Mustard enamel",
+          "linearBaseColor": [
+            0.88792,
+            0.47353,
+            0.00857,
+            1
+          ],
+          "roughness": 0.373,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Butterscotch",
+          "linearBaseColor": [
+            0.73791,
+            0.1912,
+            0.0185,
+            1
+          ],
+          "roughness": 0.43,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Polished lip",
+          "linearBaseColor": [
+            1,
+            0.72306,
+            0.14126,
+            1
+          ],
+          "roughness": 0.312,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Indigo coverts",
+          "linearBaseColor": [
+            0.0331,
+            0.07227,
+            0.17144,
+            1
+          ],
+          "roughness": 0.55,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Lid",
+          "linearBaseColor": [
+            0.00913,
+            0.00561,
+            0.02217,
+            1
+          ],
+          "roughness": 0.5,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Buttermilk",
+          "linearBaseColor": [
+            1,
+            0.87137,
+            0.57112,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "static",
+        "boneCount": 0,
+        "bones": []
+      },
+      "clips": [],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 3504,
+        "clipSampling": "not applicable",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 1,
+          "meshObjects": 1,
+          "joints": 0,
+          "actions": [],
+          "materials": 9
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "not applicable",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "red_panda",
+      "number": 9,
+      "name": "Red Panda",
+      "type": "Forest",
+      "species": "Red panda",
+      "target": "2 studs shoulder",
+      "pilot": false,
+      "source": "source/creatures/red_panda.blend",
+      "authoring": "source/red_panda.mjs",
+      "export": "exports/creatures/red_panda.glb",
+      "status": "Model review — animation pending",
+      "dimensions": [
+        4.01635,
+        2.70206,
+        7.18811
+      ],
+      "bounds": {
+        "min": [
+          -1.19935,
+          -0.00324,
+          -4.55098
+        ],
+        "max": [
+          2.817,
+          2.69882,
+          2.63713
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 9,
+      "triangleCount": 17772,
+      "materials": [
+        {
+          "name": "Cinnamon rings",
+          "linearBaseColor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.96,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Cacao",
+          "linearBaseColor": [
+            0.05286,
+            0.0185,
+            0.0356,
+            1
+          ],
+          "roughness": 0.938,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Cinnamon",
+          "linearBaseColor": [
+            0.57758,
+            0.0865,
+            0.02029,
+            1
+          ],
+          "roughness": 0.966,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Bitter chocolate",
+          "linearBaseColor": [
+            0.02122,
+            0.00913,
+            0.02416,
+            1
+          ],
+          "roughness": 0.893,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Toasted cream",
+          "linearBaseColor": [
+            1,
+            0.87137,
+            0.6105,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Russet",
+          "linearBaseColor": [
+            0.28744,
+            0.0331,
+            0.02122,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Chestnut",
+          "linearBaseColor": [
+            0.18782,
+            0.04519,
+            0.01938,
+            1
+          ],
+          "roughness": 0.32,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Night Ink",
+          "linearBaseColor": [
+            0.01521,
+            0.01096,
+            0.0319,
+            1
+          ],
+          "roughness": 0.48,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "static",
+        "boneCount": 0,
+        "bones": []
+      },
+      "clips": [],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 3848,
+        "clipSampling": "not applicable",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 1,
+          "meshObjects": 1,
+          "joints": 0,
+          "actions": [],
+          "materials": 9
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "not applicable",
+        "scale": "unverified"
+      }
+    },
+    {
+      "id": "roninlynx",
+      "number": 10,
+      "name": "Roninlynx",
+      "type": "Wind",
+      "species": "Ribbon mane",
+      "target": "3 studs shoulder",
+      "pilot": false,
+      "source": "source/creatures/roninlynx.blend",
+      "authoring": "source/roninlynx.mjs",
+      "export": "exports/creatures/roninlynx.glb",
+      "status": "Model review — animation pending",
+      "dimensions": [
+        3.51594,
+        4.527,
+        8.71365
+      ],
+      "bounds": {
+        "min": [
+          -1.49554,
+          0,
+          -5.09094
+        ],
+        "max": [
+          2.0204,
+          4.527,
+          3.62271
+        ]
+      },
+      "meshCount": 1,
+      "primitiveCount": 10,
+      "triangleCount": 17820,
+      "materials": [
+        {
+          "name": "Sumi",
+          "linearBaseColor": [
+            0.01681,
+            0.03071,
+            0.10224,
+            1
+          ],
+          "roughness": 0.74,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Blue shadow",
+          "linearBaseColor": [
+            0.007,
+            0.01033,
+            0.03955,
+            1
+          ],
+          "roughness": 0.653,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Rust mane",
+          "linearBaseColor": [
+            0.51492,
+            0.04231,
+            0.02519,
+            1
+          ],
+          "roughness": 0.673,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Steel blue",
+          "linearBaseColor": [
+            0.04817,
+            0.10462,
+            0.2384,
+            1
+          ],
+          "roughness": 0.665,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Porcelain cream",
+          "linearBaseColor": [
+            1,
+            0.7913,
+            0.52712,
+            1
+          ],
+          "roughness": 0.8,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Cinnabar",
+          "linearBaseColor": [
+            0.84687,
+            0.10462,
+            0.0319,
+            1
+          ],
+          "roughness": 0.593,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Lid",
+          "linearBaseColor": [
+            0.00913,
+            0.00561,
+            0.02217,
+            1
+          ],
+          "roughness": 0.5,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "Nectar",
+          "linearBaseColor": [
+            1,
+            0.521,
+            0.0319,
+            1
+          ],
+          "roughness": 0.4,
+          "metallic": 0,
+          "emissive": [
+            0.08,
+            0.04168,
+            0.00255
+          ]
+        },
+        {
+          "name": "Catchlight",
+          "linearBaseColor": [
+            1,
+            0.98225,
+            0.89627,
+            1
+          ],
+          "roughness": 0.21,
+          "metallic": 0,
+          "emissive": [
+            0.36,
+            0.35361,
+            0.32266
+          ]
+        },
+        {
+          "name": "Night Ink",
+          "linearBaseColor": [
+            0.01521,
+            0.01096,
+            0.0319,
+            1
+          ],
+          "roughness": 0.48,
+          "metallic": 0,
+          "emissive": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "textures": [],
+      "vertexColors": "Embedded COLOR_0 (pigment or short-range AO)",
+      "rig": {
+        "type": "static",
+        "boneCount": 0,
+        "bones": []
+      },
+      "clips": [],
+      "checks": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "loader": "passed",
+        "openEdges": 0,
+        "multiEdges": 0,
+        "weightedRoot": 0,
+        "largestPrimitive": 5456,
+        "clipSampling": "not applicable",
+        "native": {
+          "tool": "Blender bpy 4.5.6 LTS",
+          "reopened": true,
+          "objects": 1,
+          "meshObjects": 1,
+          "joints": 0,
+          "actions": [],
+          "materials": 10
+        },
+        "report": "source/export-checks.json"
+      },
+      "roblox": {
+        "import": "unverified",
+        "playback": "not applicable",
+        "scale": "unverified"
+      }
+    }
+  ],
+  "environment": [
+    {
+      "export": "exports/environment/boulder.glb",
+      "source": "source/environment/boulder.blend",
+      "dimensions": [
+        5.69519,
+        3.44717,
+        4.53635
+      ],
+      "meshInstances": 1,
+      "triangles": 660,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/bridge.glb",
+      "source": "source/environment/bridge.blend",
+      "dimensions": [
+        10.646,
+        5.044,
+        22.21048
+      ],
+      "meshInstances": 1,
+      "triangles": 5860,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/dock.glb",
+      "source": "source/environment/dock.blend",
+      "dimensions": [
+        14.4,
+        5.181,
+        23.934
+      ],
+      "meshInstances": 2,
+      "triangles": 2968,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/fence.glb",
+      "source": "source/environment/fence.blend",
+      "dimensions": [
+        5.413,
+        2.45335,
+        0.6235
+      ],
+      "meshInstances": 1,
+      "triangles": 648,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/field_camp.glb",
+      "source": "source/environment/field_camp.blend",
+      "dimensions": [
+        17.49037,
+        14.164,
+        18.5135
+      ],
+      "meshInstances": 3,
+      "triangles": 18852,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/field_capsule.glb",
+      "source": "source/environment/field_capsule.blend",
+      "dimensions": [
+        1.32354,
+        1.385,
+        1.18141
+      ],
+      "meshInstances": 6,
+      "triangles": 4656,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/inspection_circle.glb",
+      "source": "source/environment/inspection_circle.blend",
+      "dimensions": [
+        10.054,
+        1.679,
+        10.054
+      ],
+      "meshInstances": 12,
+      "triangles": 12944,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/scale_figure.glb",
+      "source": "source/environment/scale_figure.blend",
+      "dimensions": [
+        2.128,
+        4.995,
+        1.44772
+      ],
+      "meshInstances": 6,
+      "triangles": 4428,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/sunmeadow.glb",
+      "source": "source/environment/sunmeadow.blend",
+      "dimensions": [
+        399,
+        57.86437,
+        399
+      ],
+      "meshInstances": 1691,
+      "triangles": 1184462,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/tall_grass.glb",
+      "source": "source/environment/tall_grass.blend",
+      "dimensions": [
+        4.52696,
+        3.3614,
+        3.38486
+      ],
+      "meshInstances": 1,
+      "triangles": 456,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/tree_0.glb",
+      "source": "source/environment/tree_0.blend",
+      "dimensions": [
+        11.75214,
+        13.80152,
+        10.32649
+      ],
+      "meshInstances": 1,
+      "triangles": 3526,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    },
+    {
+      "export": "exports/environment/woodland_gate.glb",
+      "source": "source/environment/woodland_gate.blend",
+      "dimensions": [
+        19.33383,
+        12.7285,
+        3.28357
+      ],
+      "meshInstances": 1,
+      "triangles": 4936,
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0
+      },
+      "roblox": "unverified"
+    }
+  ]
+}

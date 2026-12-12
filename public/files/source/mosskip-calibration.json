@@ -1,0 +1,15 @@
+{
+  "mosskip": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 3,
+    "meshObjects": 2,
+    "joints": 11,
+    "actions": [
+      "mosskip_idle"
+    ],
+    "materials": 13,
+    "activeAction": "mosskip_idle",
+    "maxVertexDeltaFrames0_9": 0.19279
+  }
+}

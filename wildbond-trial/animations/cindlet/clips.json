@@ -1,0 +1,112 @@
+[
+  {
+    "name": "cindlet_idle",
+    "seconds": 3.2,
+    "loop": true,
+    "single": "animations/cindlet/cindlet_idle.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 96,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_travel",
+    "seconds": 0.8,
+    "loop": true,
+    "single": "animations/cindlet/cindlet_travel.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 24,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_alert",
+    "seconds": 0.6,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_alert.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 18,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_entrance",
+    "seconds": 1.2,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_entrance.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 36,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_attack",
+    "seconds": 0.866667,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_attack.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 26,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_hit",
+    "seconds": 0.4,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_hit.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 12,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_guard",
+    "seconds": 1.2,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_guard.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 36,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_tired",
+    "seconds": 1.066667,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_tired.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 32,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_resistance",
+    "seconds": 0.6,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_resistance.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 18,
+    "inPlace": true
+  },
+  {
+    "name": "cindlet_happy",
+    "seconds": 1.266667,
+    "loop": false,
+    "single": "animations/cindlet/cindlet_happy.glb",
+    "embedded": "exports/creatures/cindlet.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 38,
+    "inPlace": true
+  }
+]

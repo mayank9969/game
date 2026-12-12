@@ -1,0 +1,248 @@
+{
+  "mosskip": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 2,
+    "meshObjects": 1,
+    "joints": 11,
+    "actions": [
+      "mosskip_alert",
+      "mosskip_attack",
+      "mosskip_entrance",
+      "mosskip_guard",
+      "mosskip_happy",
+      "mosskip_hit",
+      "mosskip_idle",
+      "mosskip_resistance",
+      "mosskip_tired",
+      "mosskip_travel"
+    ],
+    "materials": 13,
+    "activeAction": "mosskip_idle",
+    "maxVertexDeltaFrames0_9": 0.19279
+  },
+  "cindlet": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 2,
+    "meshObjects": 1,
+    "joints": 17,
+    "actions": [
+      "cindlet_alert",
+      "cindlet_attack",
+      "cindlet_entrance",
+      "cindlet_guard",
+      "cindlet_happy",
+      "cindlet_hit",
+      "cindlet_idle",
+      "cindlet_resistance",
+      "cindlet_tired",
+      "cindlet_travel"
+    ],
+    "materials": 12,
+    "activeAction": "cindlet_idle",
+    "maxVertexDeltaFrames0_9": 0.13571
+  },
+  "cragjaw": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 10
+  },
+  "kettlecrow": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 9
+  },
+  "lumenhart": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 11
+  },
+  "pebblip": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 13
+  },
+  "red_panda": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 9
+  },
+  "riftwing": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 2,
+    "meshObjects": 1,
+    "joints": 14,
+    "actions": [
+      "riftwing_alert",
+      "riftwing_attack",
+      "riftwing_entrance",
+      "riftwing_guard",
+      "riftwing_happy",
+      "riftwing_hit",
+      "riftwing_idle",
+      "riftwing_resistance",
+      "riftwing_tired",
+      "riftwing_travel"
+    ],
+    "materials": 8,
+    "activeAction": "riftwing_idle",
+    "maxVertexDeltaFrames0_9": 1.16807
+  },
+  "rinsecoon": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 12
+  },
+  "roninlynx": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 10
+  },
+  "boulder": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 1
+  },
+  "bridge": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 1
+  },
+  "dock": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 2
+  },
+  "fence": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 1
+  },
+  "field_camp": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 2
+  },
+  "field_capsule": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 2,
+    "meshObjects": 1,
+    "joints": 4,
+    "actions": [
+      "field_capsule_close",
+      "field_capsule_open"
+    ],
+    "materials": 6,
+    "activeAction": "field_capsule_open",
+    "maxVertexDeltaFrames0_9": 1.12736
+  },
+  "inspection_circle": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 12
+  },
+  "scale_figure": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 2,
+    "meshObjects": 1,
+    "joints": 8,
+    "actions": [
+      "scale_figure_walk"
+    ],
+    "materials": 6,
+    "activeAction": "scale_figure_walk",
+    "maxVertexDeltaFrames0_9": 1.44334
+  },
+  "sunmeadow": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1673,
+    "meshObjects": 1673,
+    "joints": 0,
+    "actions": [],
+    "materials": 20
+  },
+  "tall_grass": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 1
+  },
+  "tree_0": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 1
+  },
+  "woodland_gate": {
+    "tool": "Blender bpy 4.5.6 LTS",
+    "reopened": true,
+    "objects": 1,
+    "meshObjects": 1,
+    "joints": 0,
+    "actions": [],
+    "materials": 1
+  }
+}

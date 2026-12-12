@@ -1,0 +1,38 @@
+# Wildbond Island | Verification and handoff
+
+Local asset trial only. No Roblox Studio installation was found. There is no trial place, live game, purchase, upload, published animation or asset ID. Import, scale, orientation, materials, rig playback, collisions and frame performance in Studio remain **unverified**.
+
+## Outputs
+
+- Ten editable non-block creature designs with genuine binary exports and in-file materials. The seven non-pilots are static by design.
+- Mosskip, Cindlet and Riftwing: ten named body motions per pilot embedded in the main export, plus a matching single-animation binary per take.
+- Sunmeadow with a dock, field camp, inspection circle, path, stream, bridge, tall grass, clearing and hill gate. Shared hinged Field Capsule and articulated neutral mannequin are separate files.
+
+## Source and binary tests
+
+Mosskip was authored, exported and reopened alone before the other nine. The first idle GLB had 11 joints and 15 animated channels. The leaf-tip sample at 0 and 3.2 s matched within floating-point tolerance; the tip moved at intermediate samples. The initial Blender reopen and displacement measurement are in `source/mosskip-calibration.json`.
+
+The final ten creature files and twelve environment/prop files were generated with Blender's Python module 4.5.6 LTS and reopened using that module, not the GUI. The three active pilot idle actions and both prop actions produced changing evaluated mesh vertices from frames 0 to 9; their inactive clips are retained as actions. Native counts are in `source/native-checks.json`.
+
+Khronos glTF Validator and Three.js GLTFLoader read 52 GLBs: 10 creatures, 30 single-track equivalents and 12 environment/prop files. `source/inspect.mjs` tests every pilot take with AnimationMixer and direct measurement of skinned positions at 13 time samples; non-root channels must change, and the idle and travel seam must close. This tests deformation and repeatability, not artistic acceptance or engine parity.
+
+The final binaries had zero validator errors, warnings or informational findings. The custom geometry audit found no boundary or over-shared indexed edges in the primitives, and no vertex with weight on root joint 0. The largest primitive was 17,936 triangles. Creature totals range from 12,700 to 17,820. RGB, emissive and roughness factors are embedded, along with vertex color. No missing texture dependency was needed. These are volumetric models, not sprites or billboard substitutes.
+
+## Visual and viewer checks
+
+- Actual-output renders were inspected from four directions. The same surface approach covers Mosskip's seed hood and arched blade, Pebblip's finned head, stone basin and pearl, Cindlet's articulated bellows, Cragjaw's long chisel face and layered indigo armor, and Riftwing's swept membranes and segmented tail. Lumenhart has the crescent crown, Rinsecoon an integrated swirl door, Kettlecrow a curved spout and handle, Red Panda the mask and cinnamon rings, and Roninlynx a swept anatomical mane. The intended variety and common palette are visible in `previews/lineup.jpg`. Final taste and production approval belong to the reviewer.
+- `previews/inspection.jpg`, `previews/island.jpg` and `previews/field-camp.jpg` use the viewer cameras; the three pilot portraits use the live exported rigs. `previews/capsule-arc.jpg` and `previews/field-capsule.jpg` are frames from capture. No concept images stand in for the models.
+- Playwright with Chromium 141 and WebGL 2 tested portrait selection, all 30 pilot motions, front/side/back views, neutral comparison, pause, companion switching, camera and help controls. Browser tests use both real DOM events and deterministic timeline stepping. `source/viewer-checks.json` contains the measured state samples. `source/check-delivery.mjs` also opened the compiled standalone viewer over loopback, fetched all thirteen required GLBs and ten portraits, played encounter, successful capture, reset and failed capture on the live render clock, and resolved the file links.
+- Walk/stop/turn, rock avoidance, bridge height, follower catch-up, grass entry and resume were exercised for all pilots. The encounter checks verify the initially hidden target, the grass and alert phase, entrance and two-actor scene. Capture hides and releases the same wild actor. Interrupted encounter, capture, reactions, send/recall and heal resolve safely through reset. The action controls block conflicting starts. Skip resolves long actions. The viewer has no ownership, multiplayer, production progression, persistence or trading.
+- Corrections from review: a degenerate swirl tip was closed; rounded prop indexing was cleaned; terrain panels got return walls and undersides; the capsule received a non-root core; close camera tree occlusion, reversed encounter tufts, a follower-turn issue and a portrait-lens obstruction were addressed. A final contact pass raised low wing and sole poses. `source/export-checks.json` records the resulting sampled minima and seam errors.
+
+## Defects and limitations
+
+- Roblox Studio is the remaining verification blocker. No native trial place is claimed. Studio may change pivots, per-primitive material colors, scale or eye-scale tracks. Studio collision proxies, movement/controller bindings and Luau sequences are not supplied by the GLB importer. Use the separate take files before the multi-clip masters. Single-animation FBX files were not exported; the fallback procedure is documented in README.md.
+- Mesh groups overlap at articulated transitions. This is not a production retopology, UV, LOD or IK pass. The armatures are deliberately lightweight. Slight paw slide or trim intersections can occur in strong poses and on slopes. The lowest sampled Mosskip resistance point was about 0.00015 design units below zero after interpolation. Riftwing's lowest sampled travel point stayed about 0.205 above its reference ground. The closed-edge audit is not a self-intersection test.
+- The walk surface and obstacle clearances use the original height function and simplified radii, not a full physics world. The terrain is a finite-sampling mesh. Prop and wing overlap may occur outside the marked route. The island file contains 1,673 placements, about 1.18 million triangles counting repeats. Profile, split, and set collision behavior in Studio before using it on a device. The viewer batches visible instances, culls nearby obstructions, and reuses a soft-focus render of the same island behind the orbitable garden. The inspection stand adapts to size; the avatar and creature keep their relative scale.
+- WebGL 2 and a local HTTP server are required. Software rendering is slower than a hardware GPU. Small-screen layouts were reviewed in Chromium, not on physical phones. Synthesized cues are enabled by interaction; loudspeaker output and subjective mix were not auditioned. Blender was used via its native `bpy` API; interactive GUI authoring and Studio playback were not tested.
+
+## Next chat
+
+Open **`wildbond-trial/README.md`**, **`STATUS.md`**, **`manifest.json`** and **`animation-cues.json`** first. Preserve `source/`, `exports/`, `animations/`, `demo/` and `previews/` together. Run the loopback demo. If Studio is available, follow the README's local-only calibration using `animations/mosskip/mosskip_idle.glb` and `exports/environment/scale_figure.glb`. Compare the leaf motion, rig, vertex color and scale to `source/creatures/mosskip.blend` and `previews/mosskip.jpg` before importing more. Then verify Cindlet and Riftwing takes, static designs, Field Capsule and the Sunmeadow route. Use `source/NOTES.md` for authoring and rebuilds. Record actual Studio results separately; do not upload or extend the game without permission.

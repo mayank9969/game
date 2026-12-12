@@ -1,0 +1,33 @@
+{
+  "clock": "seconds; independent of clip sample rate; all creature tracks local to the rig",
+  "pilotSuffixes": ["idle", "travel", "alert", "entrance", "attack", "hit", "guard", "tired", "resistance", "happy"],
+  "loopSuffixes": ["idle", "travel"],
+  "states": ["explore", "encounter", "battle", "capturing", "success or failure", "reset"],
+  "encounter": {
+    "length": 4,
+    "grassAndAlert": [0, 0.6],
+    "wildEntrance": [0.6, 1.8],
+    "cameraTwoShot": [1.8, 2.8],
+    "idleAndName": [2.8, 4],
+    "next": "battle"
+  },
+  "capture": {
+    "origin": [0, 0.5],
+    "throw": [0.5, 1.2],
+    "open": [0.89, 1.22],
+    "resistance": [1.2, 1.8],
+    "drawInAndSpark": [1.46, 1.85],
+    "closeAndDrop": [1.8, 2.3],
+    "pulses": [[2.4, 2.72], [2.91, 3.23]],
+    "hold": [3.23, 3.5],
+    "focus": [0.54, 2.44],
+    "success": {"lightAndChime": [3.5, 4.2], "happyAndCard": [4.2, 5.5], "next": "success"},
+    "failure": {"reopen": [3.5, 3.9], "releaseAndAlert": [3.59, 4.43], "restoreCamera": [3.78, 4.9], "next": "battle"}
+  },
+  "sendOut": {"open": [0.12, 0.52], "appear": [0.35, 0.77], "entrance": [0.35, 1.55]},
+  "recall": {"open": [0, 0.4], "drawIn": [0.28, 0.9], "close": [0.82, 1.22]},
+  "heal": {"happy": [0, 1.267], "lightAndLabel": [0, 1.65]},
+  "battle": "Act on the companion. Attack drives an opposing hit at 0.44; motions return to idle. No damage ledger.",
+  "skip": "Resolve the running sequence to its normal final state without queuing additional effects.",
+  "reset": "Cancel playback, input and effects, clear capsule, reveal and target, restore one idle companion and a valid mode camera. Never removes source data."
+}

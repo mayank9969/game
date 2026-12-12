@@ -1,0 +1,112 @@
+[
+  {
+    "name": "riftwing_idle",
+    "seconds": 3.2,
+    "loop": true,
+    "single": "animations/riftwing/riftwing_idle.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 96,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_travel",
+    "seconds": 1,
+    "loop": true,
+    "single": "animations/riftwing/riftwing_travel.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 30,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_alert",
+    "seconds": 0.6,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_alert.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 18,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_entrance",
+    "seconds": 1.2,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_entrance.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 36,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_attack",
+    "seconds": 0.866667,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_attack.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 26,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_hit",
+    "seconds": 0.4,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_hit.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 12,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_guard",
+    "seconds": 1.2,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_guard.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 36,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_tired",
+    "seconds": 1.066667,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_tired.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 32,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_resistance",
+    "seconds": 0.6,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_resistance.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 18,
+    "inPlace": true
+  },
+  {
+    "name": "riftwing_happy",
+    "seconds": 1.266667,
+    "loop": false,
+    "single": "animations/riftwing/riftwing_happy.glb",
+    "embedded": "exports/creatures/riftwing.glb",
+    "fps": 30,
+    "start": 0,
+    "end": 38,
+    "inPlace": true
+  }
+]
