@@ -1,0 +1,235 @@
+EPISODE 05 — THE CHILDREN WHO DISAPPEAR
+VOICE GENERATION BRIEF
+
+Generate two complete dialogue tracks, one Hinglish and one English, using the exact supplied lines below. This animation ZIP is silent and contains no existing generated voices. Do not add lines, translate literally, combine speakers, or put music or sound effects into the dialogue files.
+
+DELIVERY
+
+- Create separate dry WAV files for each cue and language.
+- Use mono, 48 kHz, 16-bit PCM.
+- Keep both language tracks aligned to the cue order and retain the IDs below in filenames, for example `hi_D01_leo_vo.wav` and `en_D01_leo_vo.wav`.
+- Keep breaths and pauses natural. Do not rush to force the lines into short animation windows. If a line will not fit, flag it for a timing adjustment.
+- Do not add ambience, music, reverb, room tone, or Foley to these dry voice files. Foley can be mixed separately.
+- Read only the dialogue. Speaker labels and direction notes are not spoken.
+
+VOICE CAST
+
+LEO — Young male, late-teen impression. Clear, relaxed mid-range with a slight youthful brightness. Everyday Indian English pronunciation in the English version and natural Roman Hindi / Hinglish in the Hinglish version. Keep one recognizable identity across both versions. Narration is intimate and matter-of-fact, never a generic trailer voice. His spoken lines shift from casual friendship to fear and urgency.
+
+BUNTY — Young male, similar age to Leo, a little brighter and quicker. Close-friend energy, playful dry teasing, easy conversational rhythm. Let his fear show near the end without turning it into a scream-heavy performance.
+
+MOM — Adult woman, warm mid-range voice, familiar and protective. Everyday conversational delivery. Her tenderness should feel real. In the final reveal, become controlled and cold with a small change in warmth, not a melodramatic villain voice.
+
+DAD — Adult man, lower mid-range, steady and physically reassuring. His “Run!” is sharp and urgent. Keep his later actions threatening through restraint rather than shouting.
+
+MAYA — Young adult woman, Leo’s older sister. Clear mid-range, urgent but controlled, with the familiarity of someone who knows Leo well. Her first lines should feel like a real rescue attempt. Preserve warmth under the urgency.
+
+OPENING GIRL’S FATHER — Separate adult male from Leo’s Dad. Quiet, close and protective, almost a whisper as he shields his daughter.
+
+YOUNG LEO — Child voice in one brief memory line. Small, sincere and apologetic. Keep it distinct from present-day Leo while retaining a faint family resemblance.
+
+LANGUAGE DIRECTION
+
+Hinglish should sound like everyday Indian friends and family speaking naturally, in readable Roman Hindi with English words only where they fit. English should sound relaxed and conversational, with natural contractions and short replies. The tracks should carry the same story facts and emotion, while each line should sound native to its language. Do not perform either version like formal dubbing or paperwork.
+
+TIMED CUES
+
+D01 | 0:00–0:07 | LEO (VO)
+HI: Hamare shehar mein har saal Seeker bachchon ko dhoondhne aata hai. Woh chhoo le… toh subah bachcha gaayab.
+EN: Every year, the Seeker comes looking for the children in our town. If it touches you… you disappear at sunrise.
+Direction: Quiet, close narration over an immediate frightening image. Leave a small pause before the consequence.
+
+D02 | 0:00–0:07 | OPENING GIRL’S FATHER
+HI: Dekho mat. Papa ki taraf dekho.
+EN: Don’t look. Look at me.
+Direction: Hushed and protective, trying to keep the girl calm.
+
+D03 | 0:07–0:15 | LEO (VO)
+HI: Humne kabhi kisi bachche ko waapas aate nahi dekha.
+EN: We’d never seen one of those children come back.
+Direction: Reflective, understated.
+
+D04 | 0:07–0:15 | MOM
+HI: Aaj raat mere paas hi rehna.
+EN: Tonight, stay close to me.
+Direction: Gentle reassurance with a trace of worry.
+
+D05 | 0:15–0:24 | BUNTY
+HI: Dikh raha hoon?
+EN: Can you see me?
+
+D06 | 0:15–0:24 | LEO
+HI: Nahi. Bas tere joote kahin aur chhupa dete hain.
+EN: Nope. We just need somewhere else to hide your shoes.
+Direction: Dry friendly teasing.
+
+D07 | 0:15–0:24 | LEO
+HI: Khana leke chhupega?
+EN: You’re bringing snacks?
+
+D08 | 0:15–0:24 | BUNTY
+HI: Seeker ko bhi doonga. Shayad tujhe khaana band kar de.
+EN: I’ll offer the Seeker one. Maybe it’ll stop eating you.
+Direction: Casual joke, matter-of-fact punchline.
+
+D09 | 0:24–0:32 | BUNTY
+HI: Waapas.
+EN: Give it back.
+
+D10 | 0:24–0:32 | LEO
+HI: Ek hi toh lene wala tha.
+EN: I was only going to take one.
+
+D11 | 0:24–0:32 | BUNTY
+HI: Haan, poora packet leke.
+EN: Then why take the whole packet?
+Direction: Small deadpan roast. Keep the hand gesture and line connected.
+
+D12 | 0:24–0:32 | MOM
+HI: Aaj Bunty bhi hamaare ghar chhupega.
+EN: Bunty’s hiding at our house tonight too.
+Direction: Warm, matter-of-fact.
+
+D13 | 0:24–0:32 | BUNTY
+HI: Aunty, snacks main laaya hoon.
+EN: I brought the snacks.
+Direction: Cheerful, proud of his contribution.
+
+D14 | 0:32–0:41 | MOM
+HI: Koi bhi awaaz aaye, darwaaza mat kholna. Main subah kholungi.
+EN: Whatever you hear, don’t open this door. I’ll come get you in the morning.
+Direction: Calm instructions with a seriousness Leo notices.
+
+D15 | 0:32–0:41 | LEO
+HI: Aapne Maya ki photo aisi kyun kar di?
+EN: Why did you scratch Maya out?
+Direction: Quiet, direct curiosity.
+
+D16 | 0:32–0:41 | MOM
+HI: Andar jao, Leo.
+EN: Inside, Leo.
+Direction: Briefly shut down the question.
+
+D17 | 0:41–0:50 | BUNTY
+HI: Teri didi ko bhi Seeker le gaya tha?
+EN: Did the Seeker take your sister too?
+Direction: Careful, curious and genuinely concerned.
+
+D18 | 0:41–0:50 | LEO
+HI: Haan. Jab main chhota tha.
+EN: Yeah. When I was little.
+Direction: Simple and restrained.
+
+D19 | 0:41–0:50 | MOM (outside)
+HI: Darwaaza mat kholna!
+EN: Don’t open the door!
+Direction: Urgent call from farther down the hall. Keep the line clean and distinct from the later attack sounds.
+
+D20 | 0:50–0:59 | BUNTY
+HI: Leo!
+EN: Leo!
+Direction: Sudden fear as the Seeker appears.
+
+D21 | 0:50–0:59 | DAD
+HI: Bhaago!
+EN: Run!
+Direction: One sharp urgent command.
+
+D22 | 0:50–0:59 | LEO
+HI: Usne Bunty ko chhoo liya!
+EN: It touched Bunty!
+Direction: Alarmed, looking at the mark.
+
+D23 | 0:59–1:08 | BUNTY
+HI: Main nahi jaana chahta.
+EN: I don’t want to go.
+Direction: Fighting tears, quiet and close.
+
+D24 | 0:59–1:08 | LEO
+HI: Papa ko madad chahiye!
+EN: Dad needs help!
+Direction: Tries to move downstairs, frightened and insistent.
+
+D25 | 0:59–1:08 | MOM
+HI: Woh sambhaal lenge. Tu mere paas reh.
+EN: He can handle it. Stay with me.
+Direction: Reassuring on the surface, firm underneath.
+
+D26 | 1:08–1:17 | MOM
+HI: Peeche.
+EN: Get back.
+Direction: Quiet warning as she shields Leo from the window.
+
+D27 | 1:08–1:17 | LEO
+HI: Maya?
+EN: Maya?
+Direction: Barely audible recognition and disbelief.
+
+D28 | 1:08–1:17 | MAYA
+HI: Leo, jaldi!
+EN: Leo, hurry!
+Direction: Urgent, familiar, trying to get him to open the window.
+
+D29 | 1:08–1:17 | MOM
+HI: Woh Maya nahi hai.
+EN: That isn’t Maya.
+Direction: Immediate and certain.
+
+D30 | 1:17–1:26 | MAYA
+HI: Tune cycle se giraake diya tha.
+EN: You gave me this when you knocked me off your bike.
+Direction: Familiar memory, gently urgent. She is proving who she is.
+
+D31 | 1:17–1:26 | YOUNG LEO
+HI: Sorry.
+EN: Sorry.
+Direction: A sincere child’s apology in the brief memory.
+
+D32 | 1:17–1:26 | MOM
+HI: Usse sab pata hai, Leo! Woh teri yaadon mein dekh sakta hai!
+EN: It knows everything, Leo! It can see your memories!
+Direction: Fearful urgency, trying to stop Leo reaching the latch.
+
+D33 | 1:26–1:34 | MAYA
+HI: Mujhe chhoone de!
+EN: Let me touch you!
+Direction: Urgent, but loving. She is trying to mark Leo so he can escape with her.
+
+D34 | 1:26–1:34 | LEO
+HI: Chhod mujhe!
+EN: Let go of me!
+Direction: Panicked as Dad pulls him back.
+
+D35 | 1:34–1:42 | BUNTY
+HI: Leo…
+EN: Leo…
+Direction: Soft, scared, asking for his friend.
+
+D36 | 1:34–1:42 | LEO
+HI: Main yahin hoon.
+EN: I’m right here.
+Direction: Reassuring Bunty while frightened himself.
+
+D37 | 1:42–1:49 | LEO
+HI: Bunty?
+EN: Bunty?
+Direction: Quiet disbelief at seeing Bunty alive beyond the fence.
+
+D38 | 1:49–1:55 | LEO
+HI: Mummy… woh zinda hain.
+EN: Mom… they’re alive.
+Direction: Shock and dawning accusation.
+
+D39 | 1:49–1:55 | MOM
+HI: Haan. Is baar bach gaye.
+EN: Yes. They got away this time.
+Direction: Cold, controlled admission. No villainous growl.
+
+D40 | 1:55–1:59 | LEO
+HI: Maya!
+EN: Maya!
+Direction: Desperate as she runs back toward him.
+
+SYNC NOTE
+
+The script gives approximate scene windows, not measured word-level cue timings. Return each WAV’s duration and a manifest keyed by cue ID. The animation project currently has no voice assets. Preserve the silent animation while the actual recordings are produced and synchronized later.
