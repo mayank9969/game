@@ -120,8 +120,7 @@ export class Api {
     Object.assign(this.state, o);
   }
   camera(pos: V3, target: V3, fov = 45, roll = 0) {
-    // Allow visibly wider environmental masters while retaining tighter portrait inserts.
-    this.cam = { pos: this.O(pos), target: this.O(target), fov: Math.max(20, Math.min(72, fov)), roll };
+    this.cam = { pos: this.O(pos), target: this.O(target), fov, roll };
   }
   lightOf(a: string, b?: string, k = 0) {
     this.light = b ? lerpCfg(PRESETS[a], PRESETS[b], Math.max(0, Math.min(1, k))) : PRESETS[a];
@@ -370,18 +369,11 @@ export class Director {
         });
       }
     }
-    // Camera finish: retain the authored angle, add a restrained eased push-in per setup.
+    // camera
     const c = this.debugCam ?? a.cam;
-    const cameraPosition = new THREE.Vector3(...c.pos);
-    const cameraTarget = new THREE.Vector3(...c.target);
-    if (!this.debugCam) {
-      const p = Math.max(0, Math.min(1, a.lt / Math.max(0.001, shot.t1 - shot.t0)));
-      const eased = p * p * (3 - 2 * p);
-      cameraPosition.lerp(cameraTarget, 0.022 * eased);
-    }
-    this.camera.position.copy(cameraPosition);
+    this.camera.position.set(...c.pos);
     this.camera.up.set(0, 1, 0);
-    this.camera.lookAt(cameraTarget);
+    this.camera.lookAt(new THREE.Vector3(...c.target));
     if (c.roll) this.camera.rotateZ(c.roll);
     this.camera.fov = c.fov;
     this.camera.updateProjectionMatrix();
