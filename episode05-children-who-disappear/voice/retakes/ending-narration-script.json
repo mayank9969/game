@@ -1,0 +1,42 @@
+{
+  "status": "audio generated for both Hindi/Hinglish and English D34–D40 narrator cues",
+  "voice": "LEO (VO)",
+  "approach": "First-person narrator retells the final sequence; replaces character dialogue for D34–D40. Short, cue-fit lines bridge quiet beats without moving the 1:59 picture timing. Hinglish uses light natural English code-switching.",
+  "cues": {
+    "D34": {
+      "scene_window": "1:26–1:34",
+      "hi": "Maya meri taraf badhi, par Papa ne mujhe peeche kheench liya. Main bas us tak pahunchna chahta tha.",
+      "en": "Maya reached for me. Dad pulled me back; I only wanted to reach her."
+    },
+    "D35": {
+      "scene_window": "1:34–1:37.6",
+      "hi": "Bunty corner mein tha; uski wrist par mark abhi bhi tha.",
+      "en": "Bunty huddled in the corner, the mark still on his wrist."
+    },
+    "D36": {
+      "scene_window": "1:37.6–1:42",
+      "hi": "Maine uska haath pakda. Dhoop mark tak pahunchi, phir woh gayab ho gaya.",
+      "en": "I held his hand. Sunlight reached the mark; then he vanished."
+    },
+    "D37": {
+      "scene_window": "1:42–1:49",
+      "hi": "Subah maine use pukara. Fence ke us paar Bunty aur baaki kids zinda the.",
+      "en": "At sunrise I called out. Beyond the fence, Bunty and the other kids were alive."
+    },
+    "D38": {
+      "scene_window": "1:49–1:53.4",
+      "hi": "Mummy ki aankhon mein surprise nahi tha. Woh sab pehle se jaanti thi.",
+      "en": "Mom wasn't surprised. She already knew the kids had escaped."
+    },
+    "D39": {
+      "scene_window": "1:53.4–1:56",
+      "hi": "Mummy ne kaha, iss baar bachche bach gaye.",
+      "en": "Mom said they got away this time."
+    },
+    "D40": {
+      "scene_window": "1:56–1:59",
+      "hi": "Curtains band hue, Maya meri taraf daudti rahi.",
+      "en": "The curtains closed as Maya ran toward me."
+    }
+  }
+}

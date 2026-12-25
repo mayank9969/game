@@ -198,7 +198,7 @@ function s01(t: number, a: Api) {
     look: t < 3.5 ? add(ankle, [0, 0.1, 0]) : undefined,
     face: {},
   });
-  a.camera(KV(t, [0, [-0.25, 0.14, 0.5]], [5.3, [-0.35, 0.17, 0.9]]), KV(t, [0, [-1.75, 0.17, -1.75]], [5.3, [-1.85, 0.19, -1.0]]), 42);
+  a.camera(KV(t, [0, [-0.25, 0.14, 0.5]], [5.3, [-0.35, 0.17, 0.9]]), KV(t, [0, [-1.75, 0.17, -1.75]], [5.3, [-1.85, 0.19, -1.0]]), 50);
   a.lightOf("night");
   void reach;
 }
@@ -233,7 +233,7 @@ S({
   update: (t, a) => {
     const door = K(t, [0, 0], [0.9, 0], [1.9, 1.65]);
     a.st({ door, frontWall: 1, curtain: 0, winTop: 0, keyInLock: 0 });
-    a.camera(KV(t, [0, [0.9, 1.42, -2.0]], [8, [0.95, 1.38, -1.5]]), [1.05, 1.0, 1.8], 46);
+    a.camera(KV(t, [0, [0.9, 1.42, -2.0]], [8, [0.95, 1.38, -1.5]]), [1.05, 1.0, 1.8], 55);
     // father sits on the floor holding one little shoe
     const dad: V3 = [0.55, 0, 0.6];
     a.c("girlDad", {
@@ -283,7 +283,7 @@ S({
   update: (t, a) => {
     const lid = K(t, [0, 0.5], [1.5, 0.5], [2.4, 0.0], [4.2, 0.0], [5.2, 0.55], [5.9, 1.75]);
     a.st({ lid });
-    a.camera(KV(t, [0, [1.9, 0.95, -0.1]], [9, [1.5, 1.0, -0.6]]), KV(t, [0, [-0.3, 0.72, -3.5]], [9, [-0.2, 0.8, -3.2]]), 50);
+    a.camera(KV(t, [0, [1.9, 0.95, -0.1]], [9, [1.5, 1.0, -0.6]]), KV(t, [0, [-0.3, 0.72, -3.5]], [9, [-0.2, 0.8, -3.2]]), 58);
     // Bunty inside the box (hip seated), shoes poking out of the gap
     const rise = sg(t, 5.2, 6.1);
     const climb = [
@@ -436,12 +436,12 @@ S({
     });
     a.c("bunty", { pos: A(0.25, -2.45), yaw: -0.35, look: add(a.head("mom"), [0, 0, 0]), face: fm("worry", "worry", 0.5) });
     a.prop("packet", { hand: ["bunty", 1], off: [0, 0.07, 0.02], rot: [0.2, 0, 0] });
-    a.camera([-0.3, 1.05, 0.2], [0.0, 0.95, -2.4], 40);
+    a.camera([-0.3, 1.05, 0.2], [0.0, 0.95, -2.4], 48);
   },
 });
 
 // ---------- 0:32-0:41 THE CUPBOARD CLUE (hall) ----------
-const MC = { pos: [-0.2, 1.45, 6.6] as V3, target: [0.0, 1.05, -2.2] as V3, fov: 42 };
+const MC = { pos: [-0.2, 1.45, 6.6] as V3, target: [0.0, 1.05, -2.2] as V3, fov: 48 };
 function s05(u: number, a: Api) {
   const doorA = K(u, [0, 1.05], [2.2, 1.05], [2.8, 0], [4.8, 0], [5.3, 1.05], [7.0, 1.05], [7.3, 0]);
   const bolt = u < 3.0 ? 0 : u < 7.2 ? K(u, [3.0, 0], [3.5, 1], [3.9, 1], [4.2, 0]) : K(u, [7.4, 0], [7.8, 1]);
@@ -588,7 +588,7 @@ S({
     const steps = tt > 3.7 ? clamp((tt - 3.7) / 0.6) : 0;
     a.st({ cupDoor: 0, bolt: 1, strip: 1 - 0.3 * crash, stripShadow: steps > 0 && steps < 1 ? 1 : 0, stripShadowX: steps, lampOn: 0 });
     kidsInCupboard(a, tt);
-    a.camera(KV(t, [0, [2.4, 0.6, -2.2]], [4.3, [2.3, 0.57, -2.3]]), [1.4, 0.5, -2.8], 56);
+    a.camera(KV(t, [0, [2.4, 0.6, -2.2]], [4.3, [2.3, 0.57, -2.3]]), [1.4, 0.5, -2.8], 62);
     a.lightOf("cupboard");
   },
 });
@@ -615,7 +615,7 @@ S({
     a.prop("packet", { hand: ["bunty", 0], off: [0, 0.07, 0.02], rot: [0.2, 0.0, 0.0] });
     // the Seeker, still, centered in the doorway
     a.c("maya", { pos: A(1.6, -1.45), yaw: PI, look: [1.45, 0.7, -3.0], face: {}, lean: 0.04 + 0.01 * Math.sin(t * 2) });
-    a.camera(KV(t, [0, [1.42, 1.1, -3.5]], [4.7, [1.45, 1.05, -3.35]]), [1.6, 0.75, -1.5], 62);
+    a.camera(KV(t, [0, [1.42, 1.1, -3.5]], [4.7, [1.45, 1.05, -3.35]]), [1.6, 0.75, -1.5], 68);
     a.lightOf("cupboard", "cupboardOpen", sg(t, 2.3, 3.0));
   },
 });
@@ -719,7 +719,7 @@ S({
   light: "dusk",
   update: (t, a) => {
     s07(t, a);
-    a.camera(KV(t, [0, [-0.3, 1.0, 3.0]], [3.2, [1.5, 1.0, 3.0]]), KV(t, [0, [0.9, 0.8, -1.4]], [3.2, [1.1, 0.8, -1.2]]), 48);
+    a.camera(KV(t, [0, [-0.3, 1.0, 3.0]], [3.2, [1.5, 1.0, 3.0]]), KV(t, [0, [0.9, 0.8, -1.4]], [3.2, [1.1, 0.8, -1.2]]), 56);
     a.lightOf("struggle");
   },
 });
@@ -747,7 +747,7 @@ S({
   light: "dusk",
   update: (t, a) => {
     s07(t + 5.0, a);
-    a.camera(KV(t, [0, [0.2, 1.3, 4.2]], [4, [-0.1, 1.3, 4.6]]), KV(t, [0, [0.7, 0.9, -1.2]], [4, [0.2, 1.2, -2.2]]), 50);
+    a.camera(KV(t, [0, [0.2, 1.3, 4.2]], [4, [-0.1, 1.3, 4.6]]), KV(t, [0, [0.7, 0.9, -1.2]], [4, [0.2, 1.2, -2.2]]), 58);
     a.lightOf("struggle");
   },
 });
@@ -815,9 +815,9 @@ function s08(u: number, a: Api) {
   void BED_EDGE;
 }
 const bedCam = (a: Api, p: V3, tg: V3, f: number) => a.camera(p, tg, f);
-S({ id: "s08a", name: "Bedroom – Mom checks the wrist", beat: "0:59–1:02.6 Mom checks Bunty's wrist; Bunty rubs it, pulls back", t0: 59, t1: 62.6, set: "roomA", light: "night", update: (t, a) => { s08(t, a); bedCam(a, KV(t, [0, [-1.2, 1.2, 2.3]], [3.6, [-1.1, 1.18, 2.1]]), [-1.2, 0.75, -0.8], 46); a.lightOf("night"); } });
+S({ id: "s08a", name: "Bedroom – Mom checks the wrist", beat: "0:59–1:02.6 Mom checks Bunty's wrist; Bunty rubs it, pulls back", t0: 59, t1: 62.6, set: "roomA", light: "night", update: (t, a) => { s08(t, a); bedCam(a, KV(t, [0, [-1.2, 1.2, 2.3]], [3.6, [-1.1, 1.18, 2.1]]), [-1.2, 0.75, -0.8], 54); a.lightOf("night"); } });
 S({ id: "s08w", name: "Insert – window, roof and fence at night", beat: "1:02.6–1:03.8 Establish window, roof, town fence", t0: 62.6, t1: 63.8, set: "roomA", light: "night", update: (t, a) => { s08(t + 3.6, a); a.hide("leo", "mom", "bunty"); bedCam(a, KV(t, [0, [0.6, 1.5, -0.9]], [1.2, [0.6, 1.5, -1.2]]), [0.6, -0.5, -12], 30); a.lightOf("night"); } });
-S({ id: "s08b", name: "Mom blocks the door", beat: "1:03.8–1:06.3 Leo turns to door; Mom blocks route; final crash", t0: 63.8, t1: 66.3, set: "roomA", light: "night", update: (t, a) => { s08(t + 4.8, a); bedCam(a, KV(t, [0, [-0.3, 1.35, -1.9]], [2.5, [-0.1, 1.3, -1.6]]), KV(t, [0, [1.2, 1.1, 2.0]], [2.5, [1.1, 1.1, 2.0]]), 44); a.lightOf("night"); } });
+S({ id: "s08b", name: "Mom blocks the door", beat: "1:03.8–1:06.3 Leo turns to door; Mom blocks route; final crash", t0: 63.8, t1: 66.3, set: "roomA", light: "night", update: (t, a) => { s08(t + 4.8, a); bedCam(a, KV(t, [0, [-0.3, 1.35, -1.9]], [2.5, [-0.1, 1.3, -1.6]]), KV(t, [0, [1.2, 1.1, 2.0]], [2.5, [1.1, 1.1, 2.0]]), 52); a.lightOf("night"); } });
 S({ id: "s08c", name: "Mom's hand – red, key", beat: "1:06.3–1:08 Mom wipes red from palm, pockets bedroom key; Leo watches her hand", t0: 66.3, t1: 68, set: "roomA", light: "night", update: (t, a) => { s08(t + 7.3, a); bedCam(a, KV(t, [0, [0.1, 1.2, 0.35]], [1.7, [0.35, 1.18, 0.6]]), KV(t, [0, [1.1, 0.95, 1.6]], [1.7, [1.2, 0.85, 1.8]]), 30); a.lightOf("night"); } });
 
 // ---------- 1:08-1:17 MAYA AT THE WINDOW ----------
@@ -877,10 +877,10 @@ function s09(u: number, a: Api) {
   });
   void a;
 }
-S({ id: "s09a", name: "The tap", beat: "1:08–1:10.5 A tap; everyone turns; Seeker on the roof; Mom pulls Leo from latch", t0: 68, t1: 70.8, set: "roomA", light: "night", update: (t, a) => { s09(t, a); bedCam(a, KV(t, [0, [-1.3, 1.45, 0.3]], [2.8, [-1.1, 1.45, 0.0]]), [0.6, 1.3, -2.7], 40); a.lightOf("night"); } });
+S({ id: "s09a", name: "The tap", beat: "1:08–1:10.5 A tap; everyone turns; Seeker on the roof; Mom pulls Leo from latch", t0: 68, t1: 70.8, set: "roomA", light: "night", update: (t, a) => { s09(t, a); bedCam(a, KV(t, [0, [-1.3, 1.45, 0.3]], [2.8, [-1.1, 1.45, 0.0]]), [0.6, 1.3, -2.7], 48); a.lightOf("night"); } });
 S({ id: "s09b", name: "The mask comes off", beat: "1:10.8–1:13 Seeker removes the mask", t0: 70.8, t1: 73.2, set: "roomA", light: "night", update: (t, a) => { s09(t + 2.8, a); bedCam(a, KV(t, [0, [-0.9, 1.55, -1.2]], [2.4, [-0.5, 1.55, -1.6]]), [0.62, 1.5, -2.9], KV(t, [0, [0, 30, 0]], [2.4, [0, 20, 0]])[1]); a.lightOf("night"); } });
 S({ id: "s09c", name: "Pendant reveal – Maya", beat: "1:13.2–1:14.4 Yellow star pendant, matching the photograph", t0: 73.2, t1: 74.5, set: "roomA", light: "night", update: (t, a) => { s09(t + 5.2, a); bedCam(a, KV(t, [0, [-0.6, 1.45, -1.5]], [1.3, [-0.3, 1.45, -1.9]]), [0.62, 1.5, -2.9], 20); a.lightOf("night"); } });
-S({ id: "s09d", name: "Maya points – mark, latch", beat: "1:14.5–1:16 Maya points at Bunty's mark then urgently at the latch", t0: 74.5, t1: 76.1, set: "roomA", light: "night", update: (t, a) => { s09(t + 6.5, a); bedCam(a, [-0.9, 1.5, -1.0], [0.4, 1.4, -2.8], 34); a.lightOf("night"); } });
+S({ id: "s09d", name: "Maya points – mark, latch", beat: "1:14.5–1:16 Maya points at Bunty's mark then urgently at the latch", t0: 74.5, t1: 76.1, set: "roomA", light: "night", update: (t, a) => { s09(t + 6.5, a); bedCam(a, [-0.9, 1.5, -1.0], [0.4, 1.4, -2.8], 42); a.lightOf("night"); } });
 S({ id: "s09e", name: "Leo recognises her", beat: "1:16.1–1:17 Leo recognises Maya; Mom pulls him back", t0: 76.1, t1: 77, set: "roomA", light: "night", update: (t, a) => { s09(t + 8.1, a); bedCam(a, KV(t, [0, [-1.0, 1.38, -1.75]], [0.9, [-0.9, 1.38, -1.6]]), [-0.35, 1.32, -0.55], 26); a.lightOf("night"); } });
 
 // ---------- 1:17-1:26 THE MEMORY ----------
@@ -963,11 +963,11 @@ S({
       face: fm("worry", "smirk", sg(t, 2.2, 3.0), { brow: 0.3 }),
     });
     a.prop("bandage", t < 1.2 ? { hand: ["leoY", 1], off: [0, 0.03, 0.02], rot: [0, 0, 0] } : { at: [0.07, 0.315, 0.12], rot: [0, 0.3, 0] });
-    a.camera(KV(t, [0, [0.7, 0.85, 2.3]], [3.7, [0.5, 0.7, 1.9]]), [0.2, 0.38, 0.12], 34);
+    a.camera(KV(t, [0, [0.7, 0.85, 2.3]], [3.7, [0.5, 0.7, 1.9]]), [0.2, 0.38, 0.12], 40);
     a.lightOf("memory");
   },
 });
-S({ id: "s10b", name: "Back to now – Leo reaches for the latch", beat: "1:23.2–1:26 Leo reaches for the latch; Mom pulls him away; Maya stays visible", t0: 83.2, t1: 86, set: "roomA", light: "night", update: (t, a) => { s10(t + 6.2, a); bedCam(a, KV(t, [0, [-1.2, 1.4, -0.1]], [2.8, [-1.0, 1.4, -0.2]]), [0.6, 1.4, -2.5], 42); a.lightOf("night"); } });
+S({ id: "s10b", name: "Back to now – Leo reaches for the latch", beat: "1:23.2–1:26 Leo reaches for the latch; Mom pulls him away; Maya stays visible", t0: 83.2, t1: 86, set: "roomA", light: "night", update: (t, a) => { s10(t + 6.2, a); bedCam(a, KV(t, [0, [-1.2, 1.4, -0.1]], [2.8, [-1.0, 1.4, -0.2]]), [0.6, 1.4, -2.5], 50); a.lightOf("night"); } });
 
 // ---------- 1:26-1:34 THE MISSED CONTACT ----------
 function s11(u: number, a: Api) {
@@ -1024,8 +1024,8 @@ function s11(u: number, a: Api) {
   if (tearT > 0.01 && u < 7.2) a.prop("sleeve", { hand: ["maya", 1], off: [0, 0.03, 0.05], rot: [0.3, 0.2, 0] });
   void tearT;
 }
-S({ id: "s11a", name: "Dad unlocks and enters", beat: "1:26–1:28.4 Dad unlocks the bedroom door and enters", t0: 86, t1: 88.4, set: "roomA", light: "night", update: (t, a) => { s11(t, a); bedCam(a, [-0.5, 1.4, -1.6], [1.5, 1.0, 2.2], 44); a.lightOf("night"); } });
-S({ id: "s11b", name: "Maya reaches – Dad pulls Leo", beat: "1:28.4–1:32 Maya reaches through the open top; Dad pulls Leo away; sleeve tears", t0: 88.4, t1: 91.8, set: "roomA", light: "night", update: (t, a) => { s11(t + 2.4, a); bedCam(a, KV(t, [0, [-1.4, 1.45, 0.4]], [3.4, [-1.2, 1.45, 0.0]]), [0.5, 1.5, -2.0], 40); a.lightOf("night"); } });
+S({ id: "s11a", name: "Dad unlocks and enters", beat: "1:26–1:28.4 Dad unlocks the bedroom door and enters", t0: 86, t1: 88.4, set: "roomA", light: "night", update: (t, a) => { s11(t, a); bedCam(a, [-0.5, 1.4, -1.6], [1.5, 1.0, 2.2], 52); a.lightOf("night"); } });
+S({ id: "s11b", name: "Maya reaches – Dad pulls Leo", beat: "1:28.4–1:32 Maya reaches through the open top; Dad pulls Leo away; sleeve tears", t0: 88.4, t1: 91.8, set: "roomA", light: "night", update: (t, a) => { s11(t + 2.4, a); bedCam(a, KV(t, [0, [-1.4, 1.45, 0.4]], [3.4, [-1.2, 1.45, 0.0]]), [0.5, 1.5, -2.0], 50); a.lightOf("night"); } });
 S({ id: "s11c", name: "Close – no touch, torn sleeve", beat: "1:31.8–1:32.8 Maya catches only the sleeve; no mark on skin", t0: 91.8, t1: 92.8, set: "roomA", light: "night", update: (t, a) => { s11(t + 5.8, a); bedCam(a, [-0.8, 1.6, -1.1], [0.55, 1.55, -2.2], 24); a.lightOf("night"); } });
 S({ id: "s11d", name: "Dad shuts the window", beat: "1:32.8–1:34 Dad closes the window and stays in front", t0: 92.8, t1: 94, set: "roomA", light: "night", update: (t, a) => { s11(t + 6.8, a); bedCam(a, [-1.2, 1.45, -0.3], [0.6, 1.4, -2.3], 40); a.lightOf("night", "dawn", 0.5); } });
 
@@ -1076,9 +1076,9 @@ function s12(u: number, a: Api) {
   void dawnK;
 }
 const s12Light = (t: number, a: Api) => a.lightOf("dawn", "sunrise", sg(t, 3.2, 5.0));
-S({ id: "s12a", name: "Corner – hold hands", beat: "1:34–1:37.6 Bunty backs into corner, holds out marked wrist; Leo holds his hand", t0: 94, t1: 97.6, set: "roomA", light: "dawn", update: (t, a) => { s12(t, a); bedCam(a, KV(t, [0, [1.0, 1.2, 1.6]], [3.6, [0.8, 1.15, 1.6]]), [-1.8, 0.72, 1.6], 38); s12Light(t, a); } });
+S({ id: "s12a", name: "Corner – hold hands", beat: "1:34–1:37.6 Bunty backs into corner, holds out marked wrist; Leo holds his hand", t0: 94, t1: 97.6, set: "roomA", light: "dawn", update: (t, a) => { s12(t, a); bedCam(a, KV(t, [0, [1.0, 1.2, 1.6]], [3.6, [0.8, 1.15, 1.6]]), [-1.8, 0.72, 1.6], 48); s12Light(t, a); } });
 S({ id: "s12b", name: "Sunlight reaches the mark", beat: "1:37.6–1:39.4 First sunlight reaches the mark", t0: 97.6, t1: 99.4, set: "roomA", light: "dawn", update: (t, a) => { s12(t + 3.6, a); bedCam(a, KV(t, [0, [-0.2, 0.9, 1.6]], [1.8, [-0.4, 0.85, 1.6]]), [-1.85, 0.62, 1.62], 32); s12Light(t + 3.6, a); } });
-S({ id: "s12c", name: "Bunty disappears – the quiet beat", beat: "1:39.4–1:42 Clean disappearance; packet drops; Leo reaches into empty space", t0: 99.4, t1: 102, set: "roomA", light: "dawn", update: (t, a) => { s12(t + 5.4, a); bedCam(a, KV(t, [0, [1.0, 1.2, 1.6]], [2.6, [0.7, 1.15, 1.6]]), [-1.8, 0.72, 1.6], 42); s12Light(t + 5.4, a); } });
+S({ id: "s12c", name: "Bunty disappears – the quiet beat", beat: "1:39.4–1:42 Clean disappearance; packet drops; Leo reaches into empty space", t0: 99.4, t1: 102, set: "roomA", light: "dawn", update: (t, a) => { s12(t + 5.4, a); bedCam(a, KV(t, [0, [1.0, 1.2, 1.6]], [2.6, [0.7, 1.15, 1.6]]), [-1.8, 0.72, 1.6], 50); s12Light(t + 5.4, a); } });
 
 // ---------- 1:42-1:49 THE CHILDREN BEYOND THE FENCE ----------
 function beyond(a: Api, u: number, o: { wave?: boolean } = {}) {
@@ -1130,7 +1130,7 @@ function s13(u: number, a: Api) {
 }
 const sunCfg = (a: Api) => a.lightOf("sunrise");
 S({ id: "s13a", name: "Leo at the window", beat: "1:42–1:43.6 Leo looks through the window toward the fence", t0: 102, t1: 103.6, set: "roomA", light: "sunrise", update: (t, a) => { s13(t, a); bedCam(a, KV(t, [0, [-0.5, 1.35, -1.2]], [1.6, [-0.3, 1.35, -1.25]]), [0.62, 1.33, -1.6], 28); sunCfg(a); } });
-S({ id: "s13b", name: "Beyond the fence – the children alive", beat: "1:43.6–1:48 Maya kneels beside Bunty; other children alive; red coat + star clip; Bunty taps wrist twice, points behind Leo", t0: 103.6, t1: 108, set: "roomA", light: "sunrise", update: (t, a) => { s13(t + 1.6, a); a.hide("leo", "dad"); bedCam(a, KV(t, [0, [0.55, 1.5, -1.1]], [4.4, [0.55, 1.5, -1.3]]), KV(t, [0, [0.7, -0.25, -12.4]], [4.4, [0.7, -0.2, -12.3]]), KV(t, [0, [0, 22, 0]], [4.4, [0, 16, 0]])[1]); sunCfg(a); } });
+S({ id: "s13b", name: "Beyond the fence – the children alive", beat: "1:43.6–1:48 Maya kneels beside Bunty; other children alive; red coat + star clip; Bunty taps wrist twice, points behind Leo", t0: 103.6, t1: 108, set: "roomA", light: "sunrise", update: (t, a) => { s13(t + 1.6, a); a.hide("leo", "dad"); bedCam(a, KV(t, [0, [0.55, 1.5, -1.1]], [4.4, [0.55, 1.5, -1.3]]), KV(t, [0, [0.7, -0.25, -12.4]], [4.4, [0.7, -0.2, -12.3]]), KV(t, [0, [0, 48, 0]], [4.4, [0, 42, 0]])[1]); sunCfg(a); } });
 S({ id: "s13c", name: "Leo's reaction", beat: "1:48–1:49 Leo sees the urgent point", t0: 108, t1: 109, set: "roomA", light: "sunrise", update: (t, a) => { s13(t + 6, a); bedCam(a, [-0.1, 1.3, -3.6], [0.62, 1.15, -1.55], 20); sunCfg(a); } });
 
 // ---------- 1:49-1:59 FINAL TURN ----------
@@ -1189,10 +1189,10 @@ function s14(u: number, a: Api) {
     a.c("kidB", { pos: [-1.4, -1.8, -13.4], yaw: 0.3, look: [0.6, 1.0, -1.0], shown: u > 4.8 });
   }
 }
-S({ id: "s14a", name: "The exit is blocked", beat: "1:49–1:52.2 Leo turns; Mom and Dad block the exit; Dad holds a heavy chain", t0: 109, t1: 112.2, set: "roomA", light: "sunrise", update: (t, a) => { s14(t, a); bedCam(a, KV(t, [0, [0.15, 1.2, -2.1]], [3.2, [0.35, 1.25, -1.95]]), KV(t, [0, [1.3, 1.1, 2.1]], [3.2, [1.3, 1.15, 2.0]]), 40); sunCfg(a); } });
-S({ id: "s14b", name: "Leo's view – children outside", beat: "1:52.2–1:53.4 Leo looks from them to the living children outside", t0: 112.2, t1: 113.4, set: "roomA", light: "sunrise", update: (t, a) => { s14(t + 3.2, a); beyond(a, 3.5 + t * 0.5); a.hide("leo", "mom", "dad"); bedCam(a, [0.58, 1.45, -1.25], KV(t, [0, [0.65, -0.55, -12.4]], [1.2, [0.65, -0.5, -12.3]]), 26); sunCfg(a); } });
-S({ id: "s14c", name: "Mom, cold", beat: "1:53.4–1:56 Mom approaches, expression cold; Dad holds Leo's arm as he struggles", t0: 113.4, t1: 116, set: "roomA", light: "sunrise", update: (t, a) => { s14(t + 4.4, a); bedCam(a, KV(t, [0, [-1.5, 1.4, -1.0]], [2.6, [-1.3, 1.35, -0.7]]), KV(t, [0, [0.7, 1.2, 0.6]], [2.6, [0.4, 1.15, -0.2]]), 40); sunCfg(a); } });
-S({ id: "s14d", name: "Maya runs – Mom closes the curtains", beat: "1:56–1:58.2 Maya runs toward the house; Mom closes the curtains before she reaches it", t0: 116, t1: 118.2, set: "roomA", light: "sunrise", update: (t, a) => { s14(t + 6.4, a); bedCam(a, KV(t, [0, [0.9, 1.5, -0.5]], [2.2, [0.8, 1.5, -0.9]]), [0.6, 1.2, -2.5], 38); sunCfg(a); } });
+S({ id: "s14a", name: "The exit is blocked", beat: "1:49–1:52.2 Leo turns; Mom and Dad block the exit; Dad holds a heavy chain", t0: 109, t1: 112.2, set: "roomA", light: "sunrise", update: (t, a) => { s14(t, a); bedCam(a, KV(t, [0, [0.15, 1.2, -2.1]], [3.2, [0.35, 1.25, -1.95]]), KV(t, [0, [1.3, 1.1, 2.1]], [3.2, [1.3, 1.15, 2.0]]), 50); sunCfg(a); } });
+S({ id: "s14b", name: "Leo's view – children outside", beat: "1:52.2–1:53.4 Leo looks from them to the living children outside", t0: 112.2, t1: 113.4, set: "roomA", light: "sunrise", update: (t, a) => { s14(t + 3.2, a); beyond(a, 3.5 + t * 0.5); a.hide("leo", "mom", "dad"); bedCam(a, [0.58, 1.45, -1.25], KV(t, [0, [0.65, -0.55, -12.4]], [1.2, [0.65, -0.5, -12.3]]), 42); sunCfg(a); } });
+S({ id: "s14c", name: "Mom, cold", beat: "1:53.4–1:56 Mom approaches, expression cold; Dad holds Leo's arm as he struggles", t0: 113.4, t1: 116, set: "roomA", light: "sunrise", update: (t, a) => { s14(t + 4.4, a); bedCam(a, KV(t, [0, [-1.5, 1.4, -1.0]], [2.6, [-1.3, 1.35, -0.7]]), KV(t, [0, [0.7, 1.2, 0.6]], [2.6, [0.4, 1.15, -0.2]]), 48); sunCfg(a); } });
+S({ id: "s14d", name: "Maya runs – Mom closes the curtains", beat: "1:56–1:58.2 Maya runs toward the house; Mom closes the curtains before she reaches it", t0: 116, t1: 118.2, set: "roomA", light: "sunrise", update: (t, a) => { s14(t + 6.4, a); bedCam(a, KV(t, [0, [0.9, 1.5, -0.5]], [2.2, [0.8, 1.5, -0.9]]), [0.6, 1.2, -2.5], 46); sunCfg(a); } });
 S({
   id: "s14e",
   name: "Final strike – cut to black",
